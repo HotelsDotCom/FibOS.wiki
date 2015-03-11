@@ -11,7 +11,9 @@ function UIRulerWidget(ID, options)
 | `options` | `Object` | custom option object |
 
 **Properties**
+
 `UIRulerWidget` does not have custom properties.
 
 **Methods**
+
 `UIRulerWidget` does not have custom methods.
