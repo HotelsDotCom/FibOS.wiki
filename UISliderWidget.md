@@ -2,14 +2,14 @@ Extends [`UIBaseWidget`](./UIBaseWidget).
 ```javascript
 function UISliderWidget(ID, options)
 ```
-#### Params
+## Params
 
 | name | type | notes |
 |---|---|---|
 | `ID` | `String` | main container's ID attribute |
 | `options` | `Object` | custom option object |
 
-#### Options
+## Options
 
 | name | type | default | notes |
 | --- | --- | --- | --- |
@@ -19,14 +19,14 @@ function UISliderWidget(ID, options)
 | `minValue` | `Number` | `0` | minimum value accepted |
 | `stepValue` | `Number` | `1` | step value for handler dragging |
 
-#### Properties
+## Properties
 
 | name | type | notes |
 | --- | --- | --- |
 | `mousezero` | `Number` |  |
 | `sliding` | `Boolean` |  |
 
-#### Methods
+## Methods
 
 | name | returns | notes |
 | --- | --- | --- |

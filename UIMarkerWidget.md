@@ -2,14 +2,14 @@ Extends [`UIBaseWidget`](./UIBaseWidget).
 ```javascript
 function UIMarkerWidget(ID, options)
 ```
-#### Params
+## Params
 
 | name | type | notes |
 |---|---|---|
 | `ID` | `String` | main container's ID attribute |
 | `options` | `Object` | custom option object |
 
-#### Options
+## Options
 
 | name | type | default | notes |
 | --- | --- | --- | --- |
@@ -31,11 +31,11 @@ this._options.taglist = {
 };
 ```
 
-#### Properties
+## Properties
 
 `UIMarkerWidget` does not have custom properties.
 
-#### Methods
+## Methods
 
 | name | returns | notes |
 | --- | --- | --- |

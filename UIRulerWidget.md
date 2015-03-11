@@ -2,14 +2,14 @@ Extends [`UIBaseWidget`](./UIBaseWidget).
 ```javascript
 function UIRulerWidget(ID, options)
 ```
-#### Params
+## Params
 
 | name | type | notes |
 |---|---|---|
 | `ID` | `String` | main container's ID attribute |
 | `options` | `Object` | custom option object |
 
-#### Options
+## Options
 
 | name | type | default | notes |
 | --- | --- | --- | --- |
@@ -22,10 +22,10 @@ function UIRulerWidget(ID, options)
 | `showRulerH` | `Boolean` | `true` | toggle display of horizontal ruler |
 | `showRulerV` | `Boolean` | `true` | toggle display of vertical ruler |
 
-#### Properties
+## Properties
 
 `UIRulerWidget` does not have custom properties.
 
-#### Methods
+## Methods
 
 `UIRulerWidget` does not have custom methods.

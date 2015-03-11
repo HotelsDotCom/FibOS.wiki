@@ -2,14 +2,14 @@ Extends [`UIBaseWidget`](./UIBaseWidget).
 ```javascript
 function UISpacerWidget(ID, options)
 ```
-#### Params
+## Params
 
 | name | type | notes |
 |---|---|---|
 | `ID` | `String` | main container's ID attribute |
 | `options` | `Object` | custom option object |
 
-#### Options
+## Options
 
 | name | type | default | notes |
 | --- | --- | --- | --- |
@@ -41,7 +41,7 @@ this._options.spacerSymbols = [{s:'•',f:2.8,l:1},{s:'★',f:1,l:1.09}];
 ```
 Each index has an Object with `s`,`f`,`l` properties, respectively for the symbol itself, the `font-size` multiplier and the `line-height` multiplier.
 
-#### Properties
+## Properties
 
 | name | type | notes |
 | --- | --- | --- |
@@ -52,7 +52,7 @@ Each index has an Object with `s`,`f`,`l` properties, respectively for the symbo
 | `mousezero` | `Object` |  |
 | `spacersGroups` | `Object` |  |
 
-#### Methods
+## Methods
 
 | name | returns | notes |
 | --- | --- | --- |

@@ -2,14 +2,14 @@ Extends [`UIBaseWidget`](./UIBaseWidget).
 ```javascript
 function UISpriterWidget(ID, options)
 ```
-#### Params
+## Params
 
 | name | type | notes |
 |---|---|---|
 | `ID` | `String` | main container's ID attribute |
 | `options` | `Object` | custom option object |
 
-#### Options
+## Options
 
 | name | type | default | notes |
 | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ function UISpriterWidget(ID, options)
 | `opacity` | `Number` | `0.3` | obscurers opacity |
 | `visible` | `Boolean` | `true` | default visibility before and right after sprites loaded |
 
-#### Properties
+## Properties
 
 | name | type | notes |
 |---|---|---|
@@ -29,7 +29,7 @@ function UISpriterWidget(ID, options)
 | `spritesLoaded` | `Number` |  |
 | `spritesTotal` | `Number` |  |
 
-#### Methods
+## Methods
 
 | name | returns | notes |
 | --- | --- | --- |
