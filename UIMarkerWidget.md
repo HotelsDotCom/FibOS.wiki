@@ -1,4 +1,3 @@
-## UIMarkerWidget
 Extends [`UIBaseWidget`](./UIBaseWidget).
 ```javascript
 function UIMarkerWidget(ID, options)
