@@ -2,21 +2,21 @@ The base class for every widget that works with FibOS GUI.
 ```javascript
 function UIBaseWidget(ID, options)
 ```
-#### Params
+## Params
 
 | name | type | notes |
 |---|---|---|
 | `ID` | `String` | main container's ID attribute |
 | `options` | `Object` | custom option object |
 
-#### Options
+## Options
 
 | name | type | default | notes |
 | --- | --- | --- | --- |
 | `extension` | `Object` | `{}` | style object to customize widget layout |
 | `reference` | `String` | `'body'` | selector of main element whose children will be affected by the widget |
 
-#### Properties
+## Properties
 
 | name | type | notes |
 | --- | --- | --- |
@@ -27,41 +27,41 @@ function UIBaseWidget(ID, options)
 | `_selectorsMapping` | `Object` |  |
 | `_styles` | `Object` |  |
 
-#### Methods (_public_)
+## Methods (_public_)
 
-###### hide()
+#### hide()
 ```javascript
 function hide()
 ```
 returns `void`
 
-###### show()
+#### show()
 ```javascript
 function show()
 ```
 returns `void`
 
-#### Methods (_overridable_)
+## Methods (_overridable_)
 
-###### afterInit
+#### afterInit
 ```javascript
 function afterInit()
 ```
 returns `void`
 
-###### createSubElements
+#### createSubElements
 ```javascript
 function createSubElements()
 ```
 returns `void`
 
-###### initEvents
+#### initEvents
 ```javascript
 function initEvents()
 ```
 returns `void`
 
-###### initOptions
+#### initOptions
 ```javascript
 function initOptions(options)
 ```
@@ -70,7 +70,7 @@ params
 
 returns `void`
 
-###### initStyles
+#### initStyles
 ```javascript
 function initStyles(styles)
 ```
