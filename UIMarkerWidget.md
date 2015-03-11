@@ -58,6 +58,7 @@ params
 returns `{Boolean}`
 
 #### toggleListener
+Depending on `toggle` parameter, it will activate/deactivate the `event.preventDefaults()` calls when a tag from `_options.taglist` is clicked.
 ```javascript
 function toggleListener(toggle)
 ```
