@@ -1,8 +1,7 @@
+The base class for every widget that works with FibOS GUI.
 ```javascript
 function UIBaseWidget(ID, options)
 ```
-The base class for every widget that works with FibOS GUI.
-
 #### Params
 
 | name | type | notes |
