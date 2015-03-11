@@ -36,7 +36,7 @@ function getSliderPerc()
 returns `{Number}`
 
 #### getSliderVal
-Retrieve the slider numeric value.
+Retrieves the slider numeric value.
 ```javascript
 function getSliderVal()
 ```
