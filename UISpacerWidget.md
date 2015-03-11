@@ -3,14 +3,14 @@ Extends [`UIBaseWidget`](./UIBaseWidget).
 ```javascript
 function UISpacerWidget(ID, options)
 ```
-**Params**
+#### Params
 
 | name | type | notes |
 |---|---|---|
 | `ID` | `String` | main container's ID attribute |
 | `options` | `Object` | custom option object |
 
-**Options**
+#### Options
 
 | name | type | default | notes |
 | --- | --- | --- | --- |
@@ -25,7 +25,7 @@ function UISpacerWidget(ID, options)
 | `spacerSymbols` | `Array` | `[{s:'•',f:2.8,l:1},{s:'★',f:1,l:1.09}]` | each index has an Object with `s`,`f`,`l` properties |
 | `spacerColors` | `Array` | `['#0071bc','#ed1e79','#8cc63f','#fbb03b']` | colors array for spacers |
 
-**Properties**
+#### Properties
 
 | name | type | notes |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ function UISpacerWidget(ID, options)
 | `dragging` | `jQuery Object` |  |
 | `dragged` | `jQuery Object` |  |
 
-**Methods**
+#### Methods
 
 | name | returns | notes |
 | --- | --- | --- |
