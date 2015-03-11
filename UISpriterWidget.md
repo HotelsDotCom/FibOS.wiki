@@ -31,8 +31,30 @@ function UISpriterWidget(ID, options)
 
 ## Methods
 
-| name | returns | notes |
-| --- | --- | --- |
-| `analyze` | `void` |  |
-| `filenameFromCss` | `String` |  |
-| `toggleSprite` | `void` |  |
+#### analyze
+Will analyze all elements in the DOM tree and stores informations about `background-image` css properties.
+```javascript
+function analyze()
+```
+returns `void`
+
+#### filenameFromCss
+Retrieves the filename of `background-image` css property.
+```javascript
+function filenameFromCss(cssUrl, trimExtension)
+```
+params
+- `cssUrl` `{String}` : the `background-image` css property value
+- `trimExtension` `{Boolean}` : whether include extension in the returned string
+
+returns `{String}`
+
+#### toggleSprite
+Shows the analyzed sprite with the given ID.
+```javascript
+function toggleSprite(sprite_id)
+```
+params
+- `sprite_id` `{String}` : the sprite's ID (basically the image file name without extension)
+
+returns `{String}`
