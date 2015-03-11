@@ -21,7 +21,7 @@ function UISliderWidget(ID, options)
 
 | name | returns | notes |
 | --- | --- | --- |
-| `setSliderVal(value)` | `void` | sets and outputs the slider value from given `value` |
-| `setSliderPerc(percentage)` | `void` | sets and outputs the slider value from given `percentage` |
+| `setSliderVal(value)` | `void` | sets the slider value from given `value` |
+| `setSliderPerc(percentage)` | `void` | sets the slider value from given `percentage` |
 | `getSliderVal()` | `Number` | retrieve the slider numeric value |
 | `getSliderPerc()` | `Number` | retrieve the slider percentage value |
