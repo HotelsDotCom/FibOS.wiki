@@ -1,3 +1,11 @@
+- [Constructor](#constructor)
+- [Params](#params)
+- [Options](#options)
+- [Properties](#properties)
+- [Methods](#methods)
+- [Example](#example)
+
+## Constructor
 Extends [`UIBaseWidget`](./UIBaseWidget).
 ```javascript
 function UIRulerWidget(ID, options)
@@ -29,3 +37,15 @@ function UIRulerWidget(ID, options)
 ## Methods
 
 `UIRulerWidget` does not have custom methods.
+
+## Example
+```javascript
+var myRuler = new UIRulerWidget('#myElement', {
+    showMousePos: false,
+    rulerWidth: 30,
+    extension: {
+        guideline: {background:'#33f'},
+        ruler_label: {'font-family':'Open Sans', color:'#f00'}
+    }
+});
+```
