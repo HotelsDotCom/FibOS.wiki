@@ -38,7 +38,7 @@ this._options.taglist = {
 ## Methods
 
 #### addMarkerToElement
-Adds the marker `highlight` and `font-info` elements around the given DOM element.
+Adds the `highlight` and `font-info` elements around the given DOM element, depending on what `_options.checkUseMarker` and `_options.checkUseFont` return.
 ```javascript
 function addMarkerToElement(DOMelement)
 ```
@@ -67,7 +67,7 @@ params
 returns `void`
 
 #### unmarkEvent
-Bound to `click` event on both `highlight` and `font-info` elements.
+Bound to `click` event on both `highlight` and `font-info` elements. It will remove the clicked marker element.
 ```javascript
 function unmarkEvent(event)
 ```
