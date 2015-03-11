@@ -39,16 +39,34 @@ function UIBaseWidget(ID, options)
 
 ## Methods (_public_)
 
-#### hide()
+#### hide
 ```javascript
 function hide()
 ```
 returns `void`
 
-#### show()
+#### show
 ```javascript
 function show()
 ```
+returns `void`
+
+#### setOptions()
+```javascript
+function setOptions(...)
+```
+params
+- a mutable list of options objects that will extend `this._options`
+
+returns `void`
+
+#### setStyles
+```javascript
+function setStyles(...)
+```
+params
+- a mutable list of style objects that will extend `this._style`
+
 returns `void`
 
 ## Methods (_overridable_)
