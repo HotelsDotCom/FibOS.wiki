@@ -22,7 +22,7 @@ function UISpacerWidget(ID, options)
 | `groupCallback` | `Function` | `null` | callback for new group added |
 | `spacersList` | `Array` | see below | the list of usable spacers |
 | `spacerMin` | `Number` | `3` | minimum index for `spacersList` Array |
-| `spacerSymbols` | `Array` | see below | symbols array with rendering information |
+| `spacerSymbols` | `Array` | see below | symbols array with rendering informations |
 | `spacerColors` | `Array` | see below | colors array for spacers |
 
 `spacersList` default value
