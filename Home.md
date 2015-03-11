@@ -1,9 +1,9 @@
 # Widgets API
 
-- [UIBaseWidget](#uibasewidget)
-- [UIMarkerWidget](#uimarkerwidget)
-- [UIRulerWidget](#uirulerwidget)
-- [UISliderWidget](#uisliderwidget)
-- [UISpacerWidget](#uispacerwidget)
-- [UISpriterWidget](#uispriterwidget)
+- [UIBaseWidget](/UIBaseWidget)
+- [UIMarkerWidget](/UIMarkerWidget)
+- [UIRulerWidget](/UIRulerWidget)
+- [UISliderWidget](/UISliderWidget)
+- [UISpacerWidget](/UISpacerWidget)
+- [UISpriterWidget](/UISpriterWidget)
 
