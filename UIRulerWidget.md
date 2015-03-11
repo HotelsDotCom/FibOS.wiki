@@ -1,4 +1,3 @@
-## UIRulerWidget
 Extends [`UIBaseWidget`](./UIBaseWidget).
 ```javascript
 function UIRulerWidget(ID, options)
