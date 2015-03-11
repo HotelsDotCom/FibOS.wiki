@@ -1,4 +1,3 @@
-## UISliderWidget
 Extends [`UIBaseWidget`](./UIBaseWidget).
 ```javascript
 function UISliderWidget(ID, options)
