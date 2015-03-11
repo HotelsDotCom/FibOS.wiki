@@ -40,10 +40,10 @@ this._options.taglist = {
 #### addMarkerToElement
 Adds the `highlight` and `font-info` elements around the given DOM element, depending on what `_options.checkUseMarker` and `_options.checkUseFont` return.
 ```javascript
-function addMarkerToElement(DOMelement)
+function addMarkerToElement(element)
 ```
 params
-- `DOMelement` `{DOMElement}` : the DOM element to be analyzed
+- `element` `{DOMElement}` : the DOM element to be analyzed
 
 returns `{Boolean}`
 
