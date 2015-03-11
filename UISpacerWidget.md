@@ -18,11 +18,11 @@ function UISpacerWidget(ID, options)
 | `localStorage` | `String` | `'fibonacciGroups'` | LocalStorage name |
 | `moveCallback` | `Function` | `null` | callback for single spacer moved |
 | `spacerClass` | `String` | `'fibospacer'` | common class for each spacer |
-| `spacerColors` | `Array` | see below | colors array for spacers |
+| `spacerColors` | `Array` | [see below](#spacercolors-default-value) | colors array for spacers |
 | `spacerMatch` | `RegExp` | `/fibospacer|fs|_| /g` | RegExp to get only the spacer number |
 | `spacerMin` | `Number` | `3` | minimum index for `spacersList` Array |
-| `spacersList` | `Array` | see below | the list of usable spacers |
-| `spacerSymbols` | `Array` | see below | symbols array with rendering informations |
+| `spacersList` | `Array` | [see below](#spacerslist-default-value) | the list of usable spacers |
+| `spacerSymbols` | `Array` | [see below](#spacersymbols-default-value) | symbols array with rendering informations |
 
 ###### `spacerColors` default value:
 ```javascript
