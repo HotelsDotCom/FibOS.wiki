@@ -20,7 +20,16 @@ function UIMarkerWidget(ID, options)
 | `fontData` | `String` | `'markerFI'` | data name for fontinfo elements |
 | `markerClass` | `String` | `'fiboMarker'` | common highlight element class |
 | `markerData` | `String` | `'markerHL'` | data name for marker elements |
-| `taglist` | `Object` | `{}` | list of tags on which to apply the marker |
+| `taglist` | `Object` | [see below](#taglist-default-value) | list of tags on which to apply the marker |
+
+###### `taglist` default value:
+```javascript
+this._options.taglist = {
+    p:true, span:true, strong:true, li:true,
+    h1:true, h2:true, h3:true, h4:true, h5:true, h6:true,
+    a:true, input:true, select:true, textfield:true, label:true
+};
+```
 
 #### Properties
 
