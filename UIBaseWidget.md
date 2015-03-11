@@ -3,21 +3,21 @@
 ```javascript
 function UIBaseWidget(ID, options)
 ```
-**Params**
+#### Params
 
 | name | type | notes |
 |---|---|---|
 | `ID` | `String` | main container's ID attribute |
 | `options` | `Object` | custom option object |
 
-**Options**
+#### Options
 
 | name | type | default | notes |
 | --- | --- | --- | --- |
 | `reference` | `String` | `'body'` | selector of main element whose children will be affected by the widget |
 | `extension` | `Object` | `{}` | style object to customize widget layout |
 
-**Properties**
+#### Properties
 
 | name | type | notes |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ function UIBaseWidget(ID, options)
 | `_styles` | `Object` |  |
 | `_options` | `Object` |  |
 
-**Methods**
+#### Methods
 
 _public_
 
