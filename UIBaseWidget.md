@@ -51,7 +51,8 @@ function show()
 ```
 returns `void`
 
-#### setOptions `v1.1.4+`
+#### setOptions
+`v1.1.4+`
 ```javascript
 function setOptions(...)
 ```
@@ -60,7 +61,8 @@ params
 
 returns `void`
 
-#### setStyles `v1.1.4+`
+#### setStyles
+`v1.1.4+`
 ```javascript
 function setStyles(...)
 ```
