@@ -56,9 +56,18 @@ Each index has an Object with `s`,`f`,`l` properties, respectively for the symbo
 
 | name | returns | notes |
 | --- | --- | --- |
+| `addNewSpacer(number, groupName)` | `void` |  |
 | `dragSpacer($spacer)` | `void` |  |
+| `getLocalStorage(hidden)` | `String` |  |
 | `getSpacersList(onlyActive)` | `Array` |  |
 | `getSpacerType(spacer)` | `String` |  |
+| `jsonToString(json, joinString)` | `String` |  |
+| `loadSpacersFromJson(json, hidden)` | `String` |  |
+| `offsetCustomGroup(spacersList, offset)` | `void` |  |
+| `offsetGroup(offset)` | `void` |  |
+| `renameGroup(oldName,newName)` | `Boolean` |  |
+| `saveOffsetGroup(offset)` | `void` |  |
 | `selectGroup(groupName)` | `void` |  |
+| `setLocalStorage()` | `Boolean` |  |
 | `setMouseZero(mousezero)` | `void` |  |
 | `updateGroups()` | `void` |  |
