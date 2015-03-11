@@ -11,6 +11,7 @@ function UIMarkerWidget(ID, options)
 | `options` | `Object` | custom option object |
 
 **Properties**
+
 `UIMarkerWidget` does not have custom properties.
 
 **Methods**
