@@ -28,9 +28,36 @@ function UISliderWidget(ID, options)
 
 ## Methods
 
-| name | returns | notes |
-| --- | --- | --- |
-| `getSliderPerc()` | `Number` | retrieve the slider percentage value |
-| `getSliderVal()` | `Number` | retrieve the slider numeric value |
-| `setSliderPerc(percentage)` | `void` | sets the slider value from given `percentage` |
-| `setSliderVal(value)` | `void` | sets the slider value from given `value` |
+#### getSliderPerc
+Retrieves the slider percentage value.
+```javascript
+function getSliderPerc()
+```
+returns `{Number}`
+
+#### getSliderVal
+Retrieve the slider numeric value.
+```javascript
+function getSliderVal()
+```
+returns `{Number}`
+
+#### setSliderPerc
+Sets the slider value from given `percentage`.
+```javascript
+function setSliderPerc(percentage)
+```
+params
+- `percentage` `{Number}` :
+
+returns `void`
+
+#### setSliderVal
+Sets the slider value from given `value`.
+```javascript
+function setSliderVal(value)
+```
+params
+- `value` `{Number}` :
+
+returns `void`
