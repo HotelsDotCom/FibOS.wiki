@@ -38,38 +38,40 @@ this._options.taglist = {
 ## Methods
 
 #### addMarkerToElement
+Adds the marker `highlight` and `font-info` elements around the given DOM element.
 ```javascript
 function addMarkerToElement(DOMelement)
 ```
 params
-- `DOMelement` {`DOMElement`} : the DOM element to be analyzed
+- `DOMelement` `{DOMElement}` : the DOM element to be analyzed
 
-returns `Boolean`
+returns `{Boolean}`
 
 #### markEvent
+Bound to `click` event on every tag of `_options.taglist`. It will call `addMarkerToElement(event.target)`.
 ```javascript
 function markEvent(event)
 ```
 params
-- `event` {`Event`} :
+- `event` `{Event}` :
 
-returns `Boolean`
+returns `{Boolean}`
 
 #### toggleListener
 ```javascript
 function toggleListener(toggle)
 ```
 params
-- `toggle` {`Boolean`} :
+- `toggle` `{Boolean}` :
 
 returns `void`
 
 #### unmarkEvent
+Bound to `click` event on both `highlight` and `font-info` elements.
 ```javascript
 function unmarkEvent(event)
 ```
 params
-- `event` {`Event`} :
+- `event` `{Event}` :
 
-returns `Boolean`
-
+returns `{Boolean}`
