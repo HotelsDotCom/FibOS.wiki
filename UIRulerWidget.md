@@ -14,13 +14,13 @@ function UIRulerWidget(ID, options)
 | name | type | default | notes |
 | --- | --- | --- | --- |
 | `guidelinesContainer` | `String` | `'#ruler_guides'` | where guidelines will be appended |
-| `showMousePos` | `Boolean` | `true` | toggle display of mouse coordinates |
-| `showRulerV` | `Boolean` | `true` | toggle display of vertical ruler |
-| `showRulerH` | `Boolean` | `true` | toggle display of horizontal ruler |
-| `rulerWidth` | `Number` | `20` | width of both rulers |
-| `rulerUnit` | `Number` | `5` | minimum unit interval (in pixel) |
-| `rulerStepMin` | `Number` | `2` | number of minimum units before medium tick |
 | `rulerStepMed` | `Number` | `5` | number of medium tick before max tick |
+| `rulerStepMin` | `Number` | `2` | number of minimum units before medium tick |
+| `rulerUnit` | `Number` | `5` | minimum unit interval (in pixel) |
+| `rulerWidth` | `Number` | `20` | width of both rulers |
+| `showMousePos` | `Boolean` | `true` | toggle display of mouse coordinates |
+| `showRulerH` | `Boolean` | `true` | toggle display of horizontal ruler |
+| `showRulerV` | `Boolean` | `true` | toggle display of vertical ruler |
 
 #### Properties
 

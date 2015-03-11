@@ -13,13 +13,13 @@ function UIMarkerWidget(ID, options)
 
 | name | type | default | notes |
 | --- | --- | --- | --- |
-| `checkUseMarker` | `Function` | `null` | if this function returns false the marker won't be applied |
 | `checkUseFont` | `Function` | `null` | if this function returns false the fontinfo won't be applied |
-| `markerClass` | `String` | `'fiboMarker'` | common highlight element class |
-| `fontClass` | `String` | `'fiboFontInfo'` | common fontinfo element class |
-| `markerData` | `String` | `'markerHL'` | data name for marker elements |
-| `fontData` | `String` | `'markerFI'` | data name for fontinfo elements |
+| `checkUseMarker` | `Function` | `null` | if this function returns false the marker won't be applied |
 | `excluded` | `String` | `''` | selector excluded from marker functionality |
+| `fontClass` | `String` | `'fiboFontInfo'` | common fontinfo element class |
+| `fontData` | `String` | `'markerFI'` | data name for fontinfo elements |
+| `markerClass` | `String` | `'fiboMarker'` | common highlight element class |
+| `markerData` | `String` | `'markerHL'` | data name for marker elements |
 | `taglist` | `Object` | `{}` | list of tags on which to apply the marker |
 
 #### Properties
@@ -30,8 +30,7 @@ function UIMarkerWidget(ID, options)
 
 | name | returns | notes |
 | --- | --- | --- |
-| `toggleListener(toggle)` | `void` |  |
 | `addMarkerToElement(DOMelement)` | `Boolean` |  |
 | `markEvent(event)` | `Boolean` |  |
+| `toggleListener(toggle)` | `void` |  |
 | `unmarkEvent(event)` | `Boolean` |  |
-

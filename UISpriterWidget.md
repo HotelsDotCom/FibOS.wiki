@@ -13,11 +13,26 @@ function UISpriterWidget(ID, options)
 
 | name | type | default | notes |
 | --- | --- | --- | --- |
+| `border` | `String` | `'#0f0'` | sprites border color |
+| `callback` | `Function` | `null` | callback triggered when all sprites are loaded |
+| `color` | `String` | `'#f00'` | obscurers color |
+| `domain` | `String` | `''` | domain accepted (will not load images outside domain) |
+| `image` | `String` | `''` | sprites background image pattern |
+| `opacity` | `Number` | `0.3` | obscurers opacity |
+| `visible` | `Boolean` | `true` | default visibility before and right after sprites loaded |
 
 #### Properties
 
-`UISpriterWidget` does not have custom properties.
+| name | type | notes |
+|---|---|---|
+| `spritesInfo` | `Object` |  |
+| `spritesLoaded` | `Number` |  |
+| `spritesTotal` | `Number` |  |
 
 #### Methods
 
-`UISpriterWidget` does not have custom methods.
+| name | returns | notes |
+| --- | --- | --- |
+| `analyze` | `void` |  |
+| `filenameFromCss` | `String` |  |
+| `toggleSprite` | `void` |  |

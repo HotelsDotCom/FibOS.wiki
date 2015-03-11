@@ -13,8 +13,8 @@ function UIBaseWidget(ID, options)
 
 | name | type | default | notes |
 | --- | --- | --- | --- |
-| `reference` | `String` | `'body'` | selector of main element whose children will be affected by the widget |
 | `extension` | `Object` | `{}` | style object to customize widget layout |
+| `reference` | `String` | `'body'` | selector of main element whose children will be affected by the widget |
 
 #### Properties
 
@@ -22,10 +22,10 @@ function UIBaseWidget(ID, options)
 | --- | --- | --- |
 | `$el` | `jQuery Object` | main container element as `jQuery object` |
 | `_ID` | `String` | ID attribute for `this.$el` |
-| `_selectorsMapping` | `Object` |  |
 | `_globalSelectors` | `Object` |  |
-| `_styles` | `Object` |  |
 | `_options` | `Object` |  |
+| `_selectorsMapping` | `Object` |  |
+| `_styles` | `Object` |  |
 
 #### Methods
 
@@ -33,15 +33,15 @@ _public_
 
 | name | returns | notes |
 | --- | --- | --- |
-| `show()` | `void` |  |
 | `hide()` | `void` |  |
+| `show()` | `void` |  |
 
 _overridable_
 
 | name | returns | notes |
 | --- | --- | --- |
+| `afterInit()` | `void` |  |
+| `createSubElements()` | `void` |  |
+| `initEvents()` | `void` |  |
 | `initOptions(options)` | `void` |  |
 | `initStyles(styles)` | `void` |  |
-| `initEvents()` | `void` |  |
-| `createSubElements()` | `void` |  |
-| `afterInit()` | `void` |  |
