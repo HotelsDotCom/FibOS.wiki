@@ -57,7 +57,7 @@ returns `void`
 function setOptions(...)
 ```
 params
-- a mutable list of options objects that will extend `this._options`
+- a mutable list of options `Object` that will extend `this._options`
 
 returns `void`
 
@@ -67,7 +67,7 @@ returns `void`
 function setStyles(...)
 ```
 params
-- a mutable list of style objects that will extend `this._style`
+- a mutable list of styles `Object` that will extend `this._styles`
 
 returns `void`
 
