@@ -23,6 +23,13 @@ function UIBaseWidget(ID, options)
 
 *Methods*:
 
+_public_
+
+| name | returns | notes |
+| --- | --- | --- |
+| `show()` | `void` |  |
+| `hide()` | `void` |  |
+
 _overridable_
 
 | name | returns | notes |
@@ -32,10 +39,3 @@ _overridable_
 | `initEvents()` | `void` |  |
 | `createSubElements()` | `void` |  |
 | `afterInit()` | `void` |  |
-
-_public_
-
-| name | returns | notes |
-| --- | --- | --- |
-| `show()` | `void` |  |
-| `hide()` | `void` |  |
