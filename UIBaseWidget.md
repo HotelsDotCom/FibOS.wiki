@@ -3,14 +3,14 @@
 ```javascript
 function UIBaseWidget(ID, options)
 ```
-Params:
+*Params*:
 
 | name | type | notes |
 |---|---|---|
 | `ID` | `String` |  |
 | `options` | `Object` |  |
 
-Properties:
+*Properties*:
 
 | name | type | notes |
 | --- | --- | --- |
@@ -21,8 +21,9 @@ Properties:
 | `_styles` | `Object` |  |
 | `_options` | `Object` |  |
 
-Methods:
-overridable
+*Methods*:
+
+_overridable_
 
 | name | returns | notes |
 | --- | --- | --- |
@@ -32,7 +33,7 @@ overridable
 | `createSubElements()` | `void` |  |
 | `afterInit()` | `void` |  |
 
-public
+_public_
 
 | name | returns | notes |
 | --- | --- | --- |
