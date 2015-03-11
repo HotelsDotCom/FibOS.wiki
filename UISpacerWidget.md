@@ -1,3 +1,11 @@
+- [Constructor](#constructor)
+- [Params](#params)
+- [Options](#options)
+- [Properties](#properties)
+- [Methods](#methods)
+- [Example](#example)
+
+## Constructor
 Extends [`UIBaseWidget`](./UIBaseWidget).
 ```javascript
 function UISpacerWidget(ID, options)
@@ -71,3 +79,8 @@ Each index has an Object with `s`,`f`,`l` properties, respectively for the symbo
 | `setLocalStorage()` | `Boolean` |  |
 | `setMouseZero(mousezero)` | `void` |  |
 | `updateGroups()` | `void` |  |
+
+## Example
+```javascript
+
+```
