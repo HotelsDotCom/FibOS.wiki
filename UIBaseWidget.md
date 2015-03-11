@@ -3,25 +3,25 @@
 ```javascript
 function UIBaseWidget(ID, options)
 ```
-**Params**:
+**Params**
 
 | name | type | notes |
 |---|---|---|
-| `ID` | `String` |  |
-| `options` | `Object` |  |
+| `ID` | `String` | main container's ID attribute |
+| `options` | `Object` | custom option object |
 
-**Properties**:
+**Properties**
 
 | name | type | notes |
 | --- | --- | --- |
-| `$el` | `jQuery Object` | main container element as jQuery object |
+| `$el` | `jQuery Object` | main container element as `jQuery object` |
 | `_ID` | `String` | ID attribute for `this.$el` |
 | `_selectorsMapping` | `Object` |  |
 | `_globalSelectors` | `Object` |  |
 | `_styles` | `Object` |  |
 | `_options` | `Object` |  |
 
-**Methods**:
+**Methods**
 
 _public_
 
