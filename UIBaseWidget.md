@@ -4,5 +4,37 @@
 function UIBaseWidget(ID, options)
 ```
 Params:
-- `ID` {String}
-- `options` {Object}
+
+| name | type | notes |
+|---|---|---|
+| `ID` | `String` |  |
+| `options` | `Object` |  |
+
+Properties:
+
+| name | type | notes |
+| --- | --- | --- |
+| `$el` | `jQuery Object` | main container element as jQuery object |
+| `_ID` | `String` | ID attribute for `this.$el` |
+| `_selectorsMapping` | `Object` |  |
+| `_globalSelectors` | `Object` |  |
+| `_styles` | `Object` |  |
+| `_options` | `Object` |  |
+
+Methods:
+overridable
+
+| name | returns | notes |
+| --- | --- | --- |
+| `initOptions(options)` | `void` |  |
+| `initStyles(styles)` | `void` |  |
+| `initEvents()` | `void` |  |
+| `createSubElements()` | `void` |  |
+| `afterInit()` | `void` |  |
+
+public
+
+| name | returns | notes |
+| --- | --- | --- |
+| `show()` | `void` |  |
+| `hide()` | `void` |  |
