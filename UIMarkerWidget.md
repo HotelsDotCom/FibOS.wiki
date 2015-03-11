@@ -1,3 +1,11 @@
+- [Constructor](#constructor)
+- [Params](#params)
+- [Options](#options)
+- [Properties](#properties)
+- [Methods](#methods)
+- [Example](#example)
+
+## Constructor
 Extends [`UIBaseWidget`](./UIBaseWidget).
 ```javascript
 function UIMarkerWidget(ID, options)
