@@ -73,12 +73,20 @@ returns `void`
 ## Example
 ```javascript
 var slider_a = new UISliderWidget('slider_a', {
-    callback: function(perc,value){console.log('perc:%d, value:%d',perc,value);},
+    callback: function(perc,value){console.log('slider A - perc:%d, value:%d',perc,value);},
     minValue: 100,
     maxValue: 1000,
     stepValue: 50,
     initialValue: 250
 });
+var slider_b = new UISliderWidget('slider_b', {
+    callback: function(perc,value){console.log('slider B - perc:%d, value:%d',perc,value);},
+    minValue: 1,
+    maxValue: 50,
+    stepValue: 0.2,
+    initialValue: 1
+});
 
 $('body').append(slider_a.$el);
+$('body').append(slider_b.$el);
 ```
