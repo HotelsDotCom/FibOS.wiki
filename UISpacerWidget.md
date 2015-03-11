@@ -24,22 +24,22 @@ function UISpacerWidget(ID, options)
 | `spacersList` | `Array` | see below | the list of usable spacers |
 | `spacerSymbols` | `Array` | see below | symbols array with rendering informations |
 
-`spacerColors` default value
+###### `spacerColors` default value:
 ```javascript
 this._options.spacerColors = ['#0071bc','#ed1e79','#8cc63f','#fbb03b'];
 ```
 
-`spacersList` default value
+###### `spacersList` default value:
 ```javascript
 this._options.spacersList = [1,2,3,5,8,13,21,34,55,89,144,233];
 ```
 This value by default is retrieved using `this.getFibonacci(1,12)` method, but it can be replaced with a custom Array of numeric values.
 
-`spacerSymbols` default value
+###### `spacerSymbols` default value:
 ```javascript
 this._options.spacerSymbols = [{s:'•',f:2.8,l:1},{s:'★',f:1,l:1.09}];
 ```
-Each index has an Object with `s`,`f`,`l` properties, respectively for the symbol itself, the `font-size` multiplier, the `line-height` multiplier.
+Each index has an Object with `s`,`f`,`l` properties, respectively for the symbol itself, the `font-size` multiplier and the `line-height` multiplier.
 
 #### Properties
 
