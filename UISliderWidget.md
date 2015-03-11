@@ -1,3 +1,11 @@
+- [Constructor](#constructor)
+- [Params](#params)
+- [Options](#options)
+- [Properties](#properties)
+- [Methods](#methods)
+- [Example](#example)
+
+## Constructor
 Extends [`UIBaseWidget`](./UIBaseWidget).
 ```javascript
 function UISliderWidget(ID, options)
@@ -61,3 +69,16 @@ params
 - `value` `{Number}` :
 
 returns `void`
+
+## Example
+```javascript
+var slider_a = new UISliderWidget('slider_a', {
+    callback: function(perc,value){console.log('perc:%d, value:%d',perc,value);},
+    minValue: 100,
+    maxValue: 1000,
+    stepValue: 50,
+    initialValue: 250
+});
+
+$('body').append(slider_a.$el);
+```
