@@ -10,6 +10,13 @@ function UIBaseWidget(ID, options)
 | `ID` | `String` | main container's ID attribute |
 | `options` | `Object` | custom option object |
 
+**Options**
+
+| name | type | default | notes |
+| --- | --- | --- | --- |
+| `reference` | `String` | `'body'` | selector of main element whose children will be affected by the widget |
+| `extension` | `Object` | `{}` | style object to customize widget layout |
+
 **Properties**
 
 | name | type | notes |

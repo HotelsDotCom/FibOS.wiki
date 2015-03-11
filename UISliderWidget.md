@@ -10,6 +10,16 @@ function UISliderWidget(ID, options)
 | `ID` | `String` | main container's ID attribute |
 | `options` | `Object` | custom option object |
 
+**Options**
+
+| name | type | default | notes |
+| --- | --- | --- | --- |
+| `minValue` | `Number` | `0` | minimum value accepted |
+| `maxValue` | `Number` | `100` | maximum value accepted |
+| `initialValue` | `Number` | `100` | initial value (between min and max values) |
+| `stepValue` | `Number` | `1` | step value for handler dragging |
+| `callback` | `Function` | `null` | callback on slider value change |
+
 **Properties**
 
 | name | type | notes |
