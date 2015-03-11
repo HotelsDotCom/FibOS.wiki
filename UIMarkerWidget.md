@@ -37,9 +37,39 @@ this._options.taglist = {
 
 ## Methods
 
-| name | returns | notes |
-| --- | --- | --- |
-| `addMarkerToElement(DOMelement)` | `Boolean` |  |
-| `markEvent(event)` | `Boolean` |  |
-| `toggleListener(toggle)` | `void` |  |
-| `unmarkEvent(event)` | `Boolean` |  |
+#### addMarkerToElement
+```javascript
+function addMarkerToElement(DOMelement)
+```
+params
+- `DOMelement` {`DOMElement`} : the DOM element to be analyzed
+
+returns `Boolean`
+
+#### markEvent
+```javascript
+function markEvent(event)
+```
+params
+- `event` {`Event`} :
+
+returns `Boolean`
+
+#### toggleListener
+```javascript
+function toggleListener(toggle)
+```
+params
+- `toggle` {`Boolean`} :
+
+returns `void`
+
+#### unmarkEvent
+```javascript
+function unmarkEvent(event)
+```
+params
+- `event` {`Event`} :
+
+returns `Boolean`
+
