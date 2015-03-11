@@ -76,3 +76,16 @@ params
 - `event` `{Event}` :
 
 returns `{Boolean}`
+
+## Example
+
+```javascript
+var myMarker = new UIMarkerWidget('body', {
+    checkUseMarker: function(){return false;},
+    excluded: '.error,.info,#outsideScope',
+    taglist: {select:false, dfn:true, dt:true, small:true, big:true}
+});
+
+// show the marker infos on #insideScope element
+myMarker.addMarkerToElement(document.getElementByID('insideScope'));
+```
