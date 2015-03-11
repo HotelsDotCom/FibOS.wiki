@@ -1,3 +1,11 @@
+- [Constructor](#constructor)
+- [Params](#params)
+- [Options](#options)
+- [Properties](#properties)
+- [Methods](#methods)
+- [Example](#example)
+
+## Constructor
 Extends [`UIBaseWidget`](./UIBaseWidget).
 ```javascript
 function UISpriterWidget(ID, options)
@@ -58,3 +66,8 @@ params
 - `sprite_id` `{String}` : the sprite's ID (basically the image file name without extension)
 
 returns `{String}`
+
+## Example
+```javascript
+
+```
