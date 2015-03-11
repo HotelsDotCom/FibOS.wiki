@@ -12,8 +12,16 @@ function UISliderWidget(ID, options)
 
 **Properties**
 
-`UISliderWidget` does not have custom properties.
+| name | type | notes |
+| --- | --- | --- |
+| `sliding` | `Boolean` |  |
+| `mousezero` | `Number` |  |
 
 **Methods**
 
-`UISliderWidget` does not have custom methods.
+| name | returns | notes |
+| --- | --- | --- |
+| `setSliderVal(value)` | `void` | sets and outputs the slider value from given `value` |
+| `setSliderPerc(percentage)` | `void` | sets and outputs the slider value from given `percentage` |
+| `getSliderVal()` | `Number` | retrieve the slider numeric value |
+| `getSliderPerc()` | `Number` | retrieve the slider percentage value |
