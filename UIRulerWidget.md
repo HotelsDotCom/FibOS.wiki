@@ -3,14 +3,14 @@ Extends [`UIBaseWidget`](./UIBaseWidget).
 ```javascript
 function UIRulerWidget(ID, options)
 ```
-**Params**
+#### Params
 
 | name | type | notes |
 |---|---|---|
 | `ID` | `String` | main container's ID attribute |
 | `options` | `Object` | custom option object |
 
-**Options**
+#### Options
 
 | name | type | default | notes |
 | --- | --- | --- | --- |
@@ -23,10 +23,10 @@ function UIRulerWidget(ID, options)
 | `rulerStepMin` | `Number` | `2` | number of minimum units before medium tick |
 | `rulerStepMed` | `Number` | `5` | number of medium tick before max tick |
 
-**Properties**
+#### Properties
 
 `UIRulerWidget` does not have custom properties.
 
-**Methods**
+#### Methods
 
 `UIRulerWidget` does not have custom methods.
