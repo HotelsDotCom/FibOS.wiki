@@ -66,7 +66,7 @@ returns `void`
 function initOptions(options)
 ```
 params
-- `options` {Object} : custom options that override defaults
+- `options` `{Object}` : custom options that override defaults
 
 returns `void`
 
@@ -75,7 +75,6 @@ returns `void`
 function initStyles(styles)
 ```
 params
-- `styles` {Object} : custom css assets that override default rules
+- `styles` `{Object}` : custom css assets that override default rules
 
 returns `void`
-
