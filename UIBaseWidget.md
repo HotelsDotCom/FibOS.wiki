@@ -3,14 +3,14 @@
 ```javascript
 function UIBaseWidget(ID, options)
 ```
-*Params*:
+**Params**:
 
 | name | type | notes |
 |---|---|---|
 | `ID` | `String` |  |
 | `options` | `Object` |  |
 
-*Properties*:
+**Properties**:
 
 | name | type | notes |
 | --- | --- | --- |
@@ -21,7 +21,7 @@ function UIBaseWidget(ID, options)
 | `_styles` | `Object` |  |
 | `_options` | `Object` |  |
 
-*Methods*:
+**Methods**:
 
 _public_
 
