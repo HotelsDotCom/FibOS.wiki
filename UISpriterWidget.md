@@ -17,7 +17,7 @@ function UISpriterWidget(ID, options)
 | `callback` | `Function` | `null` | callback triggered when all sprites are loaded |
 | `color` | `String` | `'#f00'` | obscurers color |
 | `domain` | `String` | `''` | domain accepted (will not load images outside domain) |
-| `image` | `String` | `''` | sprites background image pattern |
+| `image` | `String` | `''` | image used as sprite background pattern |
 | `opacity` | `Number` | `0.3` | obscurers opacity |
 | `visible` | `Boolean` | `true` | default visibility before and right after sprites loaded |
 
