@@ -27,21 +27,55 @@ function UIBaseWidget(ID, options)
 | `_selectorsMapping` | `Object` |  |
 | `_styles` | `Object` |  |
 
-#### Methods
+#### Methods (_public_)
 
-_public_
+###### hide()
+```javascript
+function hide()
+```
+returns `void`
 
-| name | returns | notes |
-| --- | --- | --- |
-| `hide()` | `void` |  |
-| `show()` | `void` |  |
+###### show()
+```javascript
+function show()
+```
+returns `void`
 
-_overridable_
+#### Methods (_overridable_)
 
-| name | returns | notes |
-| --- | --- | --- |
-| `afterInit()` | `void` |  |
-| `createSubElements()` | `void` |  |
-| `initEvents()` | `void` |  |
-| `initOptions(options)` | `void` |  |
-| `initStyles(styles)` | `void` |  |
+###### afterInit
+```javascript
+function afterInit()
+```
+returns `void`
+
+###### createSubElements
+```javascript
+function createSubElements()
+```
+returns `void`
+
+###### initEvents
+```javascript
+function initEvents()
+```
+returns `void`
+
+###### initOptions
+```javascript
+function initOptions(options)
+```
+params
+- `options` {Object} : custom options that override defaults
+
+returns `void`
+
+###### initStyles
+```javascript
+function initStyles(styles)
+```
+params
+- `styles` {Object} : custom css assets that override default rules
+
+returns `void`
+
