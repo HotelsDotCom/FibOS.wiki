@@ -1,4 +1,3 @@
-## UISpacerWidget
 Extends [`UIBaseWidget`](./UIBaseWidget).
 ```javascript
 function UISpacerWidget(ID, options)
