@@ -51,7 +51,7 @@ function show()
 ```
 returns `void`
 
-#### setOptions()
+#### setOptions
 ```javascript
 function setOptions(...)
 ```
