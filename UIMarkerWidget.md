@@ -146,7 +146,8 @@ returns `{Boolean}`
 
 Instantiate a `UIMarkerWidget` with custom options
 ```javascript
-var myMarker = new UIMarkerWidget('body', {
+var myMarker = new UIMarkerWidget('myMarker', {
+    reference: '#myContainer',
     checkUseMarker: function(){return false;},
     excluded: '.error,.info,#outsideScope',
     taglist: {select:false, dfn:true, dt:true, small:true, big:true}
