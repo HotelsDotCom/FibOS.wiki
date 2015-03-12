@@ -32,23 +32,6 @@ function UISpacerWidget(ID, options)
 | [`spacersList`](#_optionsspacerslist) | `Array` | [see below](#_optionsspacerslist) | the list of usable spacers |
 | [`spacerSymbols`](#_optionsspacersymbols) | `Array` | [see below](#_optionsspacersymbols) | symbols array with rendering informations |
 
-###### `spacerColors` default value:
-```javascript
-this._options.spacerColors = ['#0071bc','#ed1e79','#8cc63f','#fbb03b'];
-```
-
-###### `spacersList` default value:
-```javascript
-this._options.spacersList = [1,2,3,5,8,13,21,34,55,89,144,233];
-```
-This value by default is retrieved using `this.getFibonacci(1,12)` method, but it can be replaced with a custom Array of numeric values.
-
-###### `spacerSymbols` default value:
-```javascript
-this._options.spacerSymbols = [{s:'•',f:2.8,l:1},{s:'★',f:1,l:1.09}];
-```
-Each index has an Object with `s`,`f`,`l` properties, respectively for the symbol itself, the `font-size` multiplier and the `line-height` multiplier.
-
 ## Properties
 
 | name | type | notes |
@@ -65,20 +48,21 @@ Each index has an Object with `s`,`f`,`l` properties, respectively for the symbo
 | name | returns | notes |
 | --- | --- | --- |
 | [`addNewSpacer(number,groupName)`](#addnewspacer) | `void` |  |
-| [`dragSpacer($spacer)`](#) | `void` |  |
-| [`getLocalStorage(hidden)`](#) | `String` |  |
-| [`getSpacersList(onlyActive)`](#) | `Array` |  |
-| [`getSpacerType(spacer)`](#) | `String` |  |
-| [`jsonToString(json,joinString)`](#) | `String` |  |
-| [`loadSpacersFromJson(json,hidden)`](#) | `String` |  |
-| [`offsetCustomGroup(spacersList,offset)`](#) | `void` |  |
-| [`offsetGroup(offset)`](#) | `void` |  |
-| [`renameGroup(oldName,newName)`](#) | `Boolean` |  |
-| [`saveOffsetGroup(offset)`](#) | `void` |  |
-| [`selectGroup(groupName)`](#) | `void` |  |
-| [`setLocalStorage()`](#) | `Boolean` |  |
-| [`setMouseZero(mousezero)`](#) | `void` |  |
-| [`updateGroups()`](#) | `void` |  |
+| [`dragSpacer($spacer)`](#dragspacer) | `void` |  |
+| [`getFibonacci(min,max)`](#getfibonacci) | `String` |  |
+| [`getLocalStorage(hidden)`](#getlocalstorage) | `String` |  |
+| [`getSpacersList(onlyActive)`](#getspacerslist) | `Array` |  |
+| [`getSpacerType(spacer)`](#getspacertype) | `String` |  |
+| [`jsonToString(json,joinString)`](#jsontostring) | `String` |  |
+| [`loadSpacersFromJson(json,hidden)`](#loadspacersfromjson) | `String` |  |
+| [`offsetCustomGroup(spacersList,offset)`](#offsetcustomgroup) | `void` |  |
+| [`offsetGroup(offset)`](#offsetgroup) | `void` |  |
+| [`renameGroup(oldName,newName)`](#renamegroup) | `Boolean` |  |
+| [`saveOffsetGroup(offset)`](#saveoffsetgroup) | `void` |  |
+| [`selectGroup(groupName)`](#selectgroup) | `void` |  |
+| [`setLocalStorage()`](#setlocalstorage) | `Boolean` |  |
+| [`setMouseZero(mousezero)`](#setmousezero) | `void` |  |
+| [`updateGroups()`](#updategroups) | `void` |  |
 
 ---
 
@@ -129,9 +113,13 @@ default value `3`
 type `Array`  
 default value `[1,2,3,5,8,13,21,34,55,89,144,233]`
 
+This value by default is retrieved using [`this.getFibonacci(1,12)`](#getfibonacci), but it can be replaced with a custom Array of numeric values.
+
 #### _options.spacerSymbols
 type `Array`  
 default value `[{s:'•',f:2.8,l:1},{s:'★',f:1,l:1.09}]`
+
+Each index has an Object with `s`,`f`,`l` properties, respectively for the symbol itself, the `font-size` multiplier and the `line-height` multiplier.
 
 ## Properties detailed
 
@@ -174,6 +162,16 @@ params
 
 returns `void`
 
+#### getFibonacci
+```javascript
+function getFibonacci(min, max)
+```
+params
+- `min` `{Number}` : 
+- `max` `{Number}` : 
+
+returns `{Array}`
+
 #### getLocalStorage
 ```javascript
 function getLocalStorage(hidden)
@@ -205,51 +203,89 @@ returns `{String}`
 ```javascript
 function jsonToString(json, joinString)
 ```
+params
+- `json` `{String}` : 
+- `joinString` `{String}` : 
+
+returns `{String}`
 
 #### loadSpacersFromJson
 ```javascript
 function loadSpacersFromJson(json, hidden)
 ```
+params
+- `json` `{String}` : 
+- `hidden` `{Boolean}` : 
+
+returns `{String}`
 
 #### offsetCustomGroup
 ```javascript
 function offsetCustomGroup(spacersList, offset)
 ```
+params
+- `spacersList` `{Array}` : 
+- `offset` `{Object}` : 
+
+returns `void`
 
 #### offsetGroup
 ```javascript
 function offsetGroup(offset)
 ```
+params
+- `offset` `{Object}` : 
+
+returns `void`
 
 #### renameGroup
 ```javascript
 function renameGroup(oldName, newName)
 ```
+params
+- `oldName` `{String}` : 
+- `newName` `{String}` : 
+
+returns `{Boolean}`
 
 #### saveOffsetGroup
 ```javascript
 function saveOffsetGroup(offset)
 ```
+params
+- `offset` `{Object}` : 
+
+returns `void`
 
 #### selectGroup
 ```javascript
 function selectGroup(groupName)
 ```
+params
+- `groupName` `{String}` : 
+
+returns `void`
 
 #### setLocalStorage
 ```javascript
 function setLocalStorage()
 ```
+returns `{Boolean}`
 
 #### setMouseZero
 ```javascript
 function setMouseZero(mousezero)
 ```
+params
+- `mousezero` `{Object}` : 
+
+returns `void`
 
 #### updateGroups
 ```javascript
 function updateGroups()
 ```
+returns `void`
 
 ---
 
