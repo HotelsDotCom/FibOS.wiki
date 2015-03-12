@@ -3,6 +3,10 @@
 [Examples](#examples)
 
 # Overview
+As its name suggests, this widget provide a usable slider element that can be customized with [`min`](#_optionsminvalue) and [`max`](#_optionsmaxvalue) values, a [`step`](#_optionsstepvalue) value used while dragging the handler and the [`callback`](#_optionscallback) to be triggered when the value changes.
+
+This widget can be instantiated more than once. Each one will need to be appended to an existing DOM element in order to be used.
+
 [Constructor](#constructor) |
 [Params](#params) |
 [Options](#options) |
@@ -21,18 +25,18 @@ function UISliderWidget(ID, options)
 
 | name | type | default | notes |
 | --- | --- | --- | --- |
-| `callback` | `Function` | `null` | callback on slider value change |
-| `initialValue` | `Number` | `100` | initial value (between min and max values) |
-| `maxValue` | `Number` | `100` | maximum value accepted |
-| `minValue` | `Number` | `0` | minimum value accepted |
-| `stepValue` | `Number` | `1` | step value for handler dragging |
+| [`callback`](#_optionscallback) | `Function` | `null` | callback on slider value change |
+| [`initialValue`](#_optionsinitialvalue) | `Number` | `100` | initial value (between min and max values) |
+| [`maxValue`](#_optionsmaxvalue) | `Number` | `100` | maximum value accepted |
+| [`minValue`](#_optionsminvalue) | `Number` | `0` | minimum value accepted |
+| [`stepValue`](#_optionsstepvalue) | `Number` | `1` | step value for handler dragging |
 
 ## Properties
 
 | name | type | notes |
 | --- | --- | --- |
-| `mousezero` | `Number` |  |
-| `sliding` | `Boolean` |  |
+| [`mousezero`](#mousezero) | `Number` |  |
+| [`sliding`](#sliding) | `Boolean` |  |
 
 ## Methods
 
