@@ -159,26 +159,47 @@ type `Object`
 ```javascript
 function addNewSpacer(number, groupName)
 ```
+params
+- `number` `{Number}` : 
+- `groupName` `{String}` : 
+
+returns `void`
 
 #### dragSpacer
 ```javascript
 function dragSpacer($spacer)
 ```
+params
+- `$spacer` `{jQuery Object}` : 
+
+returns `void`
 
 #### getLocalStorage
 ```javascript
 function getLocalStorage(hidden)
 ```
+params
+- `hidden` `{Boolean}` : 
+
+returns `{String}`
 
 #### getSpacersList
 ```javascript
 function getSpacersList(onlyActive)
 ```
+params
+- `onlyActive` `{Boolean}` : 
+
+returns `{String}`
 
 #### getSpacerType
 ```javascript
 function getSpacerType(spacer)
 ```
+params
+- `spacer` `{DOMElement}` : 
+
+returns `{String}`
 
 #### jsonToString
 ```javascript
