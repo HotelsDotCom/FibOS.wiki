@@ -16,8 +16,8 @@ function UIBaseWidget(ID, options)
 
 | name | type | notes |
 |---|---|---|
-| [`ID`](#paramid) | `String` | main container's ID attribute |
-| [`options`](#paramoptions) | `Object` | custom option object |
+| [`ID`](#param-id) | `String` | main container's ID attribute |
+| [`options`](#param-options) | `Object` | custom option object |
 
 ## Options
 
