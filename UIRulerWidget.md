@@ -96,13 +96,13 @@ Whether to show _mouse coordinates_ element.
 type `Boolean`  
 default value `true`
 
-Whether to show the **horizontal** ruler.
+Whether to show the _horizontal_ ruler.
 
 #### _options.showRulerV
 type `Boolean`  
 default value `true`
 
-Whether to show the **vertical** ruler.
+Whether to show the _vertical_ ruler.
 
 ## Properties
 
@@ -118,7 +118,7 @@ Whether to show the **vertical** ruler.
 Instantiate a `UIRulerWidget` with custom options
 ```javascript
 var myRuler = new UIRulerWidget('myRuler', {
-    reference: '#myElement',
+    reference: '#myContainer',
     showMousePos: false,
     rulerWidth: 30,
     extension: {
