@@ -3,9 +3,12 @@
 [Examples](#examples)
 
 # Overview
-Once this widget is initialized, it can catch all `click` events on specific tags (defined in [`taglist`](#_optionstaglist) option) and can display two kind of informations:
-- The `font-info` element will display a graphic element as shorthand for `font-family`, `font-weight` and `font-size` css rules satisfied by the given tag selector.
-- The `text-highlight` element will highlight the text boundaries concerning spacing issues: this results to a cyan blue semi-transparent rectangle above the clicked text whose height is just 2 pixels above and 2 pixels below the lowercase bounding box.
+Once this widget is initialized, it can catch all `click` events on specific tags (defined in [`taglist`](#_optionstaglist) option) and can display two kind of information:
+
+1. The **font-info** element will display a graphic element as shorthand for `font-family`, `font-weight` and `font-size` css rules satisfied by the given tag selector.
+2. The **text-highlight** element will highlight the text boundaries concerning spacing issues: this results to a cyan blue semi-transparent rectangle above the clicked text whose height is just 2 pixels above and 2 pixels below the lowercase bounding box.
+
+The [`checkUseFont`](#_optionscheckusefont) and [`checkUseMarker`](#_optionscheckusemarker) return values define which feature will be displayed.
 
 [Constructor](#constructor) | 
 [Params](#params) | 
