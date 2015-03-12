@@ -1,3 +1,7 @@
+- [Overview](#overview)
+- [Details](#details)
+- [Examples](#examples)
+
 # Overview
 The base class for every widget that works with FibOS GUI.
 
@@ -7,9 +11,6 @@ The base class for every widget that works with FibOS GUI.
 - [Properties](#properties)
 - [Methods (public)](#methods-public)
 - [Methods (overridable)](#methods-overridable)
-
-- [Details](#details)
-- [Examples](#examples)
 
 ## Constructor
 ```javascript
