@@ -76,12 +76,12 @@ this._options.taglist = {
 #### _options.checkUseFont
 type `Function`
 
-Custom function that should return a `Boolean` value defining if the `font-info` element should be visible or not.
+Custom function that should return a `Boolean` value defining if the `font-info` element will be visible or not (eg. the function can returns the `checked` state of a checkbox).
 
 #### _options.checkUseMarker
 type `Function`
 
-Custom function that should return a `Boolean` value defining if the `text-highlight` element should be visible or not.
+Custom function that should return a `Boolean` value defining if the `text-highlight` element will be visible or not (eg. the function can returns the `checked` state of a checkbox).
 
 #### _options.excluded
 type `String`
