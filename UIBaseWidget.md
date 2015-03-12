@@ -1,3 +1,4 @@
+# Overview
 The base class for every widget that works with FibOS GUI.
 
 - [Constructor](#constructor)
@@ -58,9 +59,13 @@ function UIBaseWidget(ID, options)
 
 ---
 
-## Details
+# Details
+- [Params](#params-detailed)
+- [Options](#options-detailed)
+- [Properties](#properties-detailed)
+- [Methods](#methods-detailed)
 
-### Params detailed
+## Params detailed
 
 #### (param) ID
 type `String`
@@ -72,7 +77,7 @@ type `Object`
 
 This `Object` should contains all options overrides needed for a single instance. Its [`extension`](#_optionsextention) property will override the layout.
 
-### Options detailed
+## Options detailed
 
 #### _options.extension
 type `Object`
@@ -84,7 +89,7 @@ type `String`
 
 This `String` represent the selector of reference element, that is the one whose children will be affected by the widget.
 
-### Properties detailed
+## Properties detailed
 
 #### $el
 type `jQuery Object`
@@ -181,7 +186,7 @@ type `Object`
 This `Object` will contain all _styles_ needed by the widget that can be overridden during instantiation process.
 Calling [`setStyles(...)`](#setstyles) will enhance `_styles` and the best place to do it is inside [`initStyles(opt)`](#initstyles) extension.
 
-### Methods detailed
+## Methods detailed
 
 #### afterInit
 ```javascript
