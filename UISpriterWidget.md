@@ -44,7 +44,7 @@ function UISpriterWidget(ID, options)
 | name | returns | notes |
 | --- | --- | --- |
 | [`analyze()`](#analyze) | `void` | analyze all children of [`reference`](./UIBaseWidget#_optionsreference) |
-| [`filenameFromCss(cssUrl, trimExtension)`](#filenamefromcss) | `String` | retrieve filename from `background-image` css property |
+| [`filenameFromCss(cssUrl,trimExt)`](#filenamefromcss) | `String` | retrieve filename from `background-image` css property |
 | [`toggleSprite(sprite_id)`](#togglesprites) | `String` | display the analyzed sprite with given ID |
 
 ---
@@ -142,7 +142,9 @@ params
 
 returns `{String}`
 
-## Example
+---
+
+# Examples
 Instantiate a `UISpriterWidget` with custom options
 ```javascript
 var mySpriter = new UISpriterWidget('mySpriter', {

@@ -131,7 +131,7 @@ returns `void`
 ---
 
 # Examples
-Instantiate two sliders with different options
+Create two `UISliderWidget` instances with different options
 ```javascript
 var slider_a = new UISliderWidget('slider_a', {
     callback: function(perc,value){console.log('slider A - perc:%d, value:%d',perc,value);},
