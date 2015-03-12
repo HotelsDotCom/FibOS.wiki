@@ -1,9 +1,17 @@
-- [Constructor](#constructor)
-- [Params](#params)
-- [Options](#options)
-- [Properties](#properties)
-- [Methods](#methods)
-- [Example](#example)
+[Overview](#overview) |
+[Details](#details) |
+[Examples](#examples)
+
+# Overview
+Once this widget is initialized, it will display vertical and horizontal rulers around the [`reference`](./UIBaseWidget#_optionsreference) element.
+Click and drag from one of the rulers will append a new guideline that can be moved around the page.
+Dragging a guideline back to the ruler will remove it.
+
+[Constructor](#constructor) |
+[Params](#params) |
+[Options](#options) |
+[Properties](#properties) |
+[Methods](#methods)
 
 ## Constructor
 Extends [`UIBaseWidget`](./UIBaseWidget).
@@ -12,18 +20,15 @@ function UIRulerWidget(ID, options)
 ```
 ## Params
 
-| name | type | notes |
-|---|---|---|
-| `ID` | `String` | main container's ID attribute |
-| `options` | `Object` | custom option object |
+`UIRulerWidget` does not have custom params. See [`UIBaseWidget`](./UIBaseWidget#params) for details.
 
 ## Options
 
 | name | type | default | notes |
 | --- | --- | --- | --- |
 | `guidelinesContainer` | `String` | `'#ruler_guides'` | where guidelines will be appended |
-| `rulerStepMed` | `Number` | `5` | number of medium tick before max tick |
-| `rulerStepMin` | `Number` | `2` | number of minimum units before medium tick |
+| `rulerStepMed` | `Number` | `5` | number of medium notches before max notch |
+| `rulerStepMin` | `Number` | `2` | number of minimum units before medium notch |
 | `rulerUnit` | `Number` | `5` | minimum unit interval (in pixel) |
 | `rulerWidth` | `Number` | `20` | width of both rulers |
 | `showMousePos` | `Boolean` | `true` | toggle display of mouse coordinates |
@@ -32,13 +37,84 @@ function UIRulerWidget(ID, options)
 
 ## Properties
 
-`UIRulerWidget` does not have custom properties.
+`UIRulerWidget` does not have custom properties. See [`UIBaseWidget`](./UIBaseWidget#properties) for details.
 
 ## Methods
 
-`UIRulerWidget` does not have custom methods.
+`UIRulerWidget` does not have custom methods. See [`UIBaseWidget`](./UIBaseWidget#methods) for details.
 
-## Example
+---
+
+# Details
+[Params](#params-detailed) |
+[Options](#options-detailed) |
+[Properties](#properties-detailed) |
+[Methods](#methods-detailed)
+
+## Params detailed
+`UIRulerWidget` does not have custom params. See [`UIBaseWidget`](./UIBaseWidget#params-detailed) for details.
+
+## Options detailed
+
+#### _options.guidelinesContainer
+type `String`
+default value `'#ruler_guides'`
+
+Selector for the guidelines container.
+
+#### _options.rulerStepMed
+type `Number`
+default value `5`
+
+Number of medium notches before max notch.
+
+#### _options.rulerStepMin
+type `Number`
+default value `2`
+
+Number of minimum units before medium notch.
+
+#### _options.rulerUnit
+type `Number`
+default value `5`
+
+Minimum unit interval (in pixel).
+
+#### _options.rulerWidth
+type `Number`
+default value `20`
+
+Width of both rulers (ie. width of the _vertical ruler_ and height of the _horizontal ruler_).
+
+#### _options.showMousePos
+type `Boolean`
+default value `true`
+
+Whether to show _mouse coordinates_ element.
+
+#### _options.showRulerH
+type `Boolean`
+default value `true`
+
+Whether to show the **horizontal** ruler.
+
+#### _options.showRulerV
+type `Boolean`
+default value `true`
+
+Whether to show the **vertical** ruler.
+
+## Properties
+
+`UIRulerWidget` does not have custom properties. See [`UIBaseWidget`](./UIBaseWidget#properties-detailed) for details.
+
+## Methods
+
+`UIRulerWidget` does not have custom methods. See [`UIBaseWidget`](./UIBaseWidget#methods-detailed) for details.
+
+---
+
+# Examples
 ```javascript
 var myRuler = new UIRulerWidget('#myElement', {
     showMousePos: false,
