@@ -3,9 +3,9 @@
 [Examples](#examples)
 
 # Overview
-Once this widget is initialized, it will display vertical and horizontal rulers around the [`reference`](./UIBaseWidget#_optionsreference) element.  
-Click and drag from one of the rulers will append a new guideline that can be moved around the page.  
-Dragging a guideline back to the ruler will remove it.
+Once this widget is initialized, it will display vertical and horizontal rulers around the [`reference`](./UIBaseWidget#_optionsreference) element.
+
+Click and drag from one of the rulers will append a new guideline that can be moved around the page. Dragging a guideline back to the ruler will remove it.
 
 [Constructor](#constructor) |
 [Params](#params) |
