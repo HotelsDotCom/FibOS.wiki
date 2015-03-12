@@ -10,6 +10,8 @@ Once this widget is initialized, it can catch all `click` events on specific tag
 
 The [`checkUseFont`](#_optionscheckusefont) and [`checkUseMarker`](#_optionscheckusemarker) return values define which feature will be displayed.
 
+Once the information elements are displayed, they can be removed simply clicking on them.
+
 [Constructor](#constructor) | 
 [Params](#params) | 
 [Options](#options) | 
