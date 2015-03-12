@@ -101,10 +101,10 @@ default value `true`
 
 Whether to show the _vertical_ ruler.
 
-## Properties
+## Properties detailed
 `UIRulerWidget` does not have custom properties. See [`UIBaseWidget`](./UIBaseWidget#properties-detailed) for details.
 
-## Methods
+## Methods detailed
 `UIRulerWidget` does not have custom methods. See [`UIBaseWidget`](./UIBaseWidget#methods-detailed) for details.
 
 ---
