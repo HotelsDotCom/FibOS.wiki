@@ -23,8 +23,8 @@ function UIBaseWidget(ID, options)
 
 | name | type | default | notes |
 | --- | --- | --- | --- |
-| `extension` | `Object` | `{}` | style object to customize widget layout |
-| `reference` | `String` | `'body'` | selector of main element whose children will be affected by the widget |
+| [`extension`](#extension) | `Object` | `{}` | style object to customize widget layout |
+| [`reference`](#reference) | `String` | `'body'` | selector of main element whose children will be affected by the widget |
 
 ## Properties
 
@@ -62,7 +62,21 @@ function UIBaseWidget(ID, options)
 
 ### Params detailed
 
+#### ID
+
+#### 
+
 ### Options detailed
+
+#### extension
+type `Object`
+
+This `Object` contains all custom style overrides passed during instantiation process.
+
+#### reference
+type `String`
+
+This `String` represent the selector of reference element, that is the one whose children will be affected by the widget.
 
 ### Properties detailed
 
