@@ -143,6 +143,16 @@ params
 returns `{String}`
 
 ## Example
+Instantiate a `UISpriterWidget` with custom options
 ```javascript
-
+var mySpriter = new UISpriterWidget('mySpriter', {
+    reference: '#myContainer',
+    color     : '#00f',
+    border    : '#f33',
+    image     : 'http://opengameart.org/sites/default/files/Transparency500.png',
+    extension: {
+        obscurers_container: {'border-width':'3px'}
+    }
+});
+$('body').append(mySpriter);
 ```

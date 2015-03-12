@@ -121,4 +121,5 @@ var myRuler = new UIRulerWidget('myRuler', {
         ruler_label: {'font-family':'Open Sans', color:'#f00'}
     }
 });
+$('body').append(myRuler);
 ```

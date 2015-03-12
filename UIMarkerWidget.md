@@ -179,6 +179,7 @@ var myMarker = new UIMarkerWidget('myMarker', {
     excluded: '.error,.info,#outsideScope',
     taglist: {select:false, dfn:true, dt:true, small:true, big:true}
 });
+$('body').append(myMarker);
 ```
 
 Enable the tool to retrieve font information on `click` event
