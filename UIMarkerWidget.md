@@ -1,9 +1,12 @@
+# Overview
 - [Constructor](#constructor)
 - [Params](#params)
 - [Options](#options)
 - [Properties](#properties)
 - [Methods](#methods)
-- [Example](#example)
+
+- [Details](#details)
+- [Examples](#examples)
 
 ## Constructor
 Extends [`UIBaseWidget`](./UIBaseWidget).
@@ -12,23 +15,20 @@ function UIMarkerWidget(ID, options)
 ```
 ## Params
 
-| name | type | notes |
-|---|---|---|
-| `ID` | `String` | main container's ID attribute |
-| `options` | `Object` | custom option object |
+`UIMarkerWidget` does not have custom params. See [`UIBaseWidget`](#./UIBaseWidget#params) for details.
 
 ## Options
 
 | name | type | default | notes |
 | --- | --- | --- | --- |
-| `checkUseFont` | `Function` | `null` | if this function returns false the fontinfo won't be applied |
-| `checkUseMarker` | `Function` | `null` | if this function returns false the marker won't be applied |
-| `excluded` | `String` | `''` | selector excluded from marker functionality |
-| `fontClass` | `String` | `'fiboFontInfo'` | common fontinfo element class |
-| `fontData` | `String` | `'markerFI'` | data name for fontinfo elements |
-| `markerClass` | `String` | `'fiboMarker'` | common highlight element class |
-| `markerData` | `String` | `'markerHL'` | data name for marker elements |
-| `taglist` | `Object` | [see below](#taglist-default-value) | list of tags on which to apply the marker |
+| [`checkUseFont`](#_optionscheckusefont) | `Function` | `null` | if this function returns false the fontinfo won't be applied |
+| [`checkUseMarker`](#_optionscheckusemarker) | `Function` | `null` | if this function returns false the marker won't be applied |
+| [`excluded`](#_optionsexcluded) | `String` | `''` | selector excluded from marker functionality |
+| [`fontClass`](#_optionsfontclass) | `String` | `'fiboFontInfo'` | common fontinfo element class |
+| [`fontData`](#_optionsfontdata) | `String` | `'markerFI'` | data name for fontinfo elements |
+| [`markerClass`](#_optionsmarkerclass) | `String` | `'fiboMarker'` | common highlight element class |
+| [`markerData`](#_optionsmarkerdata) | `String` | `'markerHL'` | data name for marker elements |
+| [`taglist`](#_optionstaglist) | `Object` | [see below](#taglist-default-value) | list of tags on which to apply the marker |
 
 ###### `taglist` default value:
 ```javascript
@@ -41,9 +41,51 @@ this._options.taglist = {
 
 ## Properties
 
-`UIMarkerWidget` does not have custom properties.
+`UIMarkerWidget` does not have custom properties. See [`UIBaseWidget`](#./UIBaseWidget#properties) for details.
 
 ## Methods
+
+| name | returns | notes |
+| --- | --- | --- |
+| [`addMarkerToElement(element)`](#addmarkertoelement) | `Boolean` |  |
+| [`markEvent(event)`](#markevent) | `Boolean` |  |
+| [`toggleListener(toggle)`](#togglelistener) | `void` |  |
+| [`unmarkEvent(event)`](#unmarkevent) | `Boolean` |  |
+
+---
+
+# Details
+- [Options](#options-detailed)
+- [Properties](#properties-detailed)
+- [Methods](#methods-detailed)
+
+## Options detailed
+
+#### _options.checkUseFont
+type `Function`
+
+#### _options.checkUseMarker
+type `Function`
+
+#### _options.excluded
+type `String`
+
+#### _options.fontClass
+type `String`
+
+#### _options.fontData
+type `String`
+
+#### _options.markerClass
+type `String`
+
+#### _options.markerData
+type `String`
+
+#### _options.taglist
+type `Object`
+
+## Methods detailed
 
 #### addMarkerToElement
 Adds the `highlight` and `font-info` elements around the given DOM element, depending on what `_options.checkUseMarker` and `_options.checkUseFont` return.
@@ -85,7 +127,9 @@ params
 
 returns `{Boolean}`
 
-## Example
+---
+
+# Examples
 
 ```javascript
 var myMarker = new UIMarkerWidget('body', {

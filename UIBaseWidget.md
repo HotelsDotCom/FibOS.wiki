@@ -8,6 +8,9 @@ The base class for every widget that works with FibOS GUI.
 - [Methods (public)](#methods-public)
 - [Methods (overridable)](#methods-overridable)
 
+- [Details](#details)
+- [Examples](#examples)
+
 ## Constructor
 ```javascript
 function UIBaseWidget(ID, options)
@@ -263,3 +266,7 @@ function show()
 This method simply calls `this.$el.show()`.
 
 returns `void`
+
+---
+
+#Examples
