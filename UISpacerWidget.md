@@ -26,11 +26,11 @@ function UISpacerWidget(ID, options)
 | [`localStorage`](#_optionslocalstorage) | `String` | `'fibonacciGroups'` | LocalStorage name |
 | [`moveCallback`](#_optionsmovecallback) | `Function` | `null` | callback for single spacer moved |
 | [`spacerClass`](#_optionsspacerclass) | `String` | `'fibospacer'` | common class for each spacer |
-| [`spacerColors`](#_optionsspacercolors) | `Array` | [see below](#spacercolors-default-value) | colors array for spacers |
+| [`spacerColors`](#_optionsspacercolors) | `Array` | [see below](#_optionsspacercolors) | colors array for spacers |
 | [`spacerMatch`](#_optionsspacermatch) | `RegExp` | `/fibospacer|fs|_| /g` | RegExp to get only the spacer number |
 | [`spacerMin`](#_optionsspacermin) | `Number` | `3` | minimum index for `spacersList` Array |
-| [`spacersList`](#_optionsspacerslist) | `Array` | [see below](#spacerslist-default-value) | the list of usable spacers |
-| [`spacerSymbols`](#_optionsspacersymbols) | `Array` | [see below](#spacersymbols-default-value) | symbols array with rendering informations |
+| [`spacersList`](#_optionsspacerslist) | `Array` | [see below](#_optionsspacerslist) | the list of usable spacers |
+| [`spacerSymbols`](#_optionsspacersymbols) | `Array` | [see below](#_optionsspacersymbols) | symbols array with rendering informations |
 
 ###### `spacerColors` default value:
 ```javascript
@@ -94,34 +94,44 @@ Each index has an Object with `s`,`f`,`l` properties, respectively for the symbo
 ## Options detailed
 
 #### _options.groupCallback
-type `Function`
+type `Function`  
+default value `null`
 
 #### _options.grouping
-type `Boolean`
+type `Boolean`  
+default value `true`
 
 #### _options.localStorage
-type `String`
+type `String`  
+default value `'fibonacciGroups'`
 
 #### _options.moveCallback
-type `Function`
+type `Function`  
+default value `null`
 
 #### _options.spacerClass
-type `String`
+type `String`  
+default value `'fibospacer'`
 
 #### _options.spacerColors
-type `Array`
+type `Array`  
+default value `['#0071bc','#ed1e79','#8cc63f','#fbb03b']`
 
 #### _options.spacerMatch
-type `RegExp`
+type `RegExp`  
+default value `/fibospacer|fs|_| /g`
 
 #### _options.spacerMin
-type `Number`
+type `Number`  
+default value `3`
 
 #### _options.spacersList
-type `Array`
+type `Array`  
+default value `[1,2,3,5,8,13,21,34,55,89,144,233]`
 
 #### _options.spacerSymbols
-type `Array`
+type `Array`  
+default value `[{s:'•',f:2.8,l:1},{s:'★',f:1,l:1.09}]`
 
 ## Properties detailed
 
