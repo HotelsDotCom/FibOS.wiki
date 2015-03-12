@@ -79,7 +79,8 @@ Attribute ID that will be assigned to the main container element `$el`.
 #### (param) options
 type `Object`
 
-This `Object` should contains all options overrides needed for a single instance. Its [`extension`](#_optionsextention) property will override the layout.
+This `Object` should contains all options overrides needed for a single instance.
+Its [`extension`](#_optionsextention) property will override the layout.
 
 ## Options detailed
 
@@ -147,8 +148,8 @@ will produce this css
 #### _options
 type `Object`
 
-This `Object` will contain all _options_ needed by the widget that can be overridden during instantiation process.
-By default, all widgets will have `reference` and `extension` properties. Calling [`setOptions(...)`](#setoptions) will enhance `_options` and the best place to do it is inside [`initOptions(opt)`](#initoptions) extension.
+This `Object` will contain all _options_ needed by the widget that can be overridden during instantiation process. By default, all widgets will have `reference` and `extension` properties.
+Calling [`setOptions(...)`](#setoptions) will enhance `_options` and the best place to do it is inside [`initOptions(opt)`](#initoptions) extension.
 
 #### _selectorsMapping
 type `Object`
