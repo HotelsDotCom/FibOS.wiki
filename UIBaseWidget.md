@@ -30,23 +30,143 @@ function UIBaseWidget(ID, options)
 
 | name | type | notes |
 | --- | --- | --- |
-| `$el` | `jQuery Object` | main container element as `jQuery object` |
-| `_ID` | `String` | ID attribute for `this.$el` |
-| `_globalSelectors` | `Object` |  |
-| `_options` | `Object` |  |
-| `_selectorsMapping` | `Object` |  |
-| `_styles` | `Object` |  |
+| [`$el`](#$el) | `jQuery Object` | main container element as `jQuery object` |
+| [`_ID`](#_id) | `String` | ID attribute for `this.$el` |
+| [`_globalSelectors`](#_globalselectors) | `Object` |  |
+| [`_options`](#_options) | `Object` |  |
+| [`_selectorsMapping`](#_selectorsmapping) | `Object` |  |
+| [`_styles`](#_styles) | `Object` |  |
 
 ## Methods (_public_)
 
 | name | returns | notes |
 | --- | --- | --- |
 | [`hide()`](#hide) | `void` | shorthand for `$el.hide()` |
-| [`show()`](#show) | `void` | shorthand for `$el.show()` 
 | [`setOptions(...)`](#setoptions) | `void` | extends `this._options` using passed Objects |
 | [`setStyles(...)`](#setstyles) | `void` | extends `this._styles` using passed Objects |
+| [`show()`](#show) | `void` | shorthand for `$el.show()` |
+
+## Methods (_overridable_)
+
+| name | returns | notes |
+| --- | --- | --- |
+| [`afterInit()`](#afterinit) | `void` |  |
+| [`createSubElements()`](#createsubelements) | `void` |  |
+| [`initEvents()`](#initevents) | `void` |  |
+| [`initOptions()`](#initoptions) | `void` |  |
+| [`initStyles()`](#initstyles) | `void` |  |
 
 ---
+
+## Details
+
+### Properties detailed
+
+#### $el
+type `jQuery Object`
+
+Main container element that will be created by `_createElement()` internal method.
+If the widget needs to be rendered, the `createSubElements()` method should be extended.
+
+#### _ID
+type `String`
+
+Attribute ID that will be assigned to the main container element `$el`.
+
+#### _globalSelectors
+type `Object`
+
+This object will be processed by `_createStyleTag()` internal method.
+It should have all or some of the `_styles` properties, each of them with a `Boolean` value defining if a specific selector will be appended to the widget's ID or not.
+If in `_styles` there is a property that is not in `_globalSelectors`, that selector will be appended to the widget's ID (as considered not global).
+
+eg.
+```javascript
+// extending base prototype
+MyWidget.prototype.initStyles = function(extension) {
+    this._globalSelectors = {
+        spacer_test: true
+    };
+    this.setStyles({
+        spacer :{'font-family':'Arial',color:'#f00'},
+        spacer_test :{'font-family':'Open Sans',color:'#00f','text-decoration':'underline'}
+    },extension);
+};
+
+// create custom instance
+var myWidget = new MyWidget('customWidget');
+```
+will produce this css
+```css
+#customWidget .spacer {
+    font-family: Arial;
+    color: #f00;
+}
+.spacer_test {
+    font-family: Open Sans;
+    color: #00f;
+    text-decoration: underline;
+}
+```
+
+#### _options
+type `Object`
+
+#### _selectorsMapping
+type `Object`
+
+This object will be processed by `_createStyleTag()` internal method.
+It should have all or some of the `_styles` properties, each of them with a `String` value defining the selector that will be used when the same property of `_styles` is processed.
+If in `_styles` there is a property that is not in `_selectorsMapping`, the same property name will be used as css class.
+
+eg.
+```javascript
+// extending base prototype
+MyWidget.prototype.initStyles = function(extension) {
+    this._selectorsMapping = {
+        spacer_test: '.spacer div > p'
+    };
+    this.setStyles({
+        spacer :{'font-family':'Arial',color:'#f00'},
+        spacer_test :{'font-family':'Open Sans',color:'#00f','text-decoration':'underline'}
+    },extension);
+};
+
+// create custom instance
+var myWidget = new MyWidget('customWidget');
+```
+will produce this css
+```css
+#customWidget .spacer {
+    font-family: Arial;
+    color: #f00;
+}
+#customWidget .spacer div > p {
+    font-family: Open Sans;
+    color: #00f;
+    text-decoration: underline;
+}
+```
+
+#### _styles
+type `Object`
+
+The styles Object
+
+
+### Methods detailed
+
+#### afterInit
+```javascript
+function afterInit()
+```
+returns `void`
+
+#### createSubElements
+```javascript
+function createSubElements()
+```
+returns `void`
 
 #### hide
 ```javascript
@@ -56,11 +176,27 @@ This method simply calls `this.$el.hide()`.
 
 returns `void`
 
-#### show
+#### initEvents
 ```javascript
-function show()
+function initEvents()
 ```
-This method simply calls `this.$el.show()`.
+returns `void`
+
+#### initOptions
+```javascript
+function initOptions(options)
+```
+params
+- `options` `{Object}` : custom options that override defaults
+
+returns `void`
+
+#### initStyles
+```javascript
+function initStyles(styles)
+```
+params
+- `styles` `{Object}` : custom css assets that override default rules
 
 returns `void`
 
@@ -88,40 +224,10 @@ params
 
 returns `void`
 
-## Methods (_overridable_)
-
-#### afterInit
+#### show
 ```javascript
-function afterInit()
+function show()
 ```
-returns `void`
-
-#### createSubElements
-```javascript
-function createSubElements()
-```
-returns `void`
-
-#### initEvents
-```javascript
-function initEvents()
-```
-returns `void`
-
-#### initOptions
-```javascript
-function initOptions(options)
-```
-params
-- `options` `{Object}` : custom options that override defaults
-
-returns `void`
-
-#### initStyles
-```javascript
-function initStyles(styles)
-```
-params
-- `styles` `{Object}` : custom css assets that override default rules
+This method simply calls `this.$el.show()`.
 
 returns `void`
