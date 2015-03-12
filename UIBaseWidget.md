@@ -85,11 +85,13 @@ This `Object` should contains all options overrides needed for a single instance
 
 #### _options.extension
 type `Object`
+default value `{}` (empty Object)
 
 This `Object` contains all custom style overrides passed during instantiation process.
 
 #### _options.reference
 type `String`
+default value `'body'`
 
 This `String` represent the selector of reference element, that is the one whose children will be affected by the widget.
 
