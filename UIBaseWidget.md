@@ -79,7 +79,7 @@ Attribute ID that will be assigned to the main container element `$el`.
 #### (param) options
 type `Object`
 
-This `Object` should contains all options overrides needed for a single instance.
+This `Object` should contains all options overrides needed for a single instance.  
 Its [`extension`](#_optionsextention) property will override the layout.
 
 ## Options detailed
@@ -101,7 +101,7 @@ This `String` represent the selector of reference element, that is the one whose
 #### $el
 type `jQuery Object`
 
-Main container element that will be created by `_createElement()` internal method.
+Main container element that will be created by `_createElement()` internal method.  
 If the widget needs to be rendered, the `createSubElements()` method should be extended.
 
 #### _ID
@@ -112,8 +112,8 @@ Attribute ID that is assigned to the main container element `$el`.
 #### _globalSelectors
 type `Object`
 
-This object will be processed by `_createStyleTag()` internal method.
-It should have all or some of the `_styles` properties, each of them with a `Boolean` value defining if a specific selector will be appended to the widget's ID or not.
+This object will be processed by `_createStyleTag()` internal method.  
+It should have all or some of the `_styles` properties, each of them with a `Boolean` value defining if a specific selector will be appended to the widget's ID or not.  
 If in `_styles` there is a property that is not in `_globalSelectors`, that selector will be appended to the widget's ID (as considered not global).
 
 eg.
@@ -148,14 +148,14 @@ will produce this css
 #### _options
 type `Object`
 
-This `Object` will contain all _options_ needed by the widget that can be overridden during instantiation process. By default, all widgets will have `reference` and `extension` properties.
+This `Object` will contain all _options_ needed by the widget that can be overridden during instantiation process. By default, all widgets will have `reference` and `extension` properties.  
 Calling [`setOptions(...)`](#setoptions) will enhance `_options` and the best place to do it is inside [`initOptions(opt)`](#initoptions) extension.
 
 #### _selectorsMapping
 type `Object`
 
-This object will be processed by `_createStyleTag()` internal method.
-It should have all or some of the `_styles` properties, each of them with a `String` value defining the selector that will be used when the same property of `_styles` is processed.
+This object will be processed by `_createStyleTag()` internal method.  
+It should have all or some of the `_styles` properties, each of them with a `String` value defining the selector that will be used when the same property of `_styles` is processed.  
 If in `_styles` there is a property that is not in `_selectorsMapping`, the same property name will be used as css class.
 
 eg.
@@ -190,7 +190,7 @@ will produce this css
 #### _styles
 type `Object`
 
-This `Object` will contain all _styles_ needed by the widget that can be overridden during instantiation process.
+This `Object` will contain all _styles_ needed by the widget that can be overridden during instantiation process.  
 Calling [`setStyles(...)`](#setstyles) will enhance `_styles` and the best place to do it is inside [`initStyles(opt)`](#initstyles) extension.
 
 ## Methods detailed
