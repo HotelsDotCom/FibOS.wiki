@@ -142,7 +142,9 @@ params
 
 returns `{String}`
 
-## Example
+---
+
+# Examples
 ```javascript
 
 ```
