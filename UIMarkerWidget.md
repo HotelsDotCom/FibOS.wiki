@@ -107,7 +107,7 @@ The data name that will be used to store `text-highlight` information on the cli
 
 #### _options.taglist
 type `Object`  
-default value
+default value:
 ```javascript
 this._options.taglist = {
     p:true, span:true, strong:true, li:true,
