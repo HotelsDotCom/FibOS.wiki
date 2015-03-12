@@ -1,16 +1,16 @@
-- [Overview](#overview)
-- [Details](#details)
-- [Examples](#examples)
+[Overview](#overview) | 
+[Details](#details) | 
+[Examples](#examples)
 
 # Overview
 The base class for every widget that works with FibOS GUI.
 
-- [Constructor](#constructor)
-- [Params](#params)
-- [Options](#options)
-- [Properties](#properties)
-- [Methods (public)](#methods-public)
-- [Methods (overridable)](#methods-overridable)
+[Constructor](#constructor) | 
+[Params](#params) | 
+[Options](#options) | 
+[Properties](#properties) | 
+[Methods (public)](#methods-public) | 
+[Methods (overridable)](#methods-overridable)
 
 ## Constructor
 ```javascript
@@ -64,10 +64,10 @@ function UIBaseWidget(ID, options)
 ---
 
 # Details
-- [Params](#params-detailed)
-- [Options](#options-detailed)
-- [Properties](#properties-detailed)
-- [Methods](#methods-detailed)
+[Params](#params-detailed) | 
+[Options](#options-detailed) | 
+[Properties](#properties-detailed) | 
+[Methods](#methods-detailed)
 
 ## Params detailed
 
