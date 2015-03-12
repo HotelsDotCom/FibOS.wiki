@@ -41,7 +41,7 @@ function UIRulerWidget(ID, options)
 
 ## Methods
 
-`UIRulerWidget` does not have custom methods. See [`UIBaseWidget`](./UIBaseWidget#methods) for details.
+`UIRulerWidget` does not have custom methods. See [`UIBaseWidget`](./UIBaseWidget#methods-public) for details.
 
 ---
 
