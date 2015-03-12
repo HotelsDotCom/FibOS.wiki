@@ -1,12 +1,13 @@
+- [Overview](#overview)
+- [Details](#details)
+- [Examples](#examples)
+
 # Overview
 - [Constructor](#constructor)
 - [Params](#params)
 - [Options](#options)
 - [Properties](#properties)
 - [Methods](#methods)
-
-- [Details](#details)
-- [Examples](#examples)
 
 ## Constructor
 Extends [`UIBaseWidget`](./UIBaseWidget).
