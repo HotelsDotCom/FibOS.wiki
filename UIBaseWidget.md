@@ -60,6 +60,10 @@ function UIBaseWidget(ID, options)
 
 ## Details
 
+### Params detailed
+
+### Options detailed
+
 ### Properties detailed
 
 #### $el
@@ -112,6 +116,8 @@ will produce this css
 #### _options
 type `Object`
 
+The options `Object`.
+
 #### _selectorsMapping
 type `Object`
 
@@ -151,8 +157,7 @@ will produce this css
 #### _styles
 type `Object`
 
-The styles Object
-
+The styles Object.
 
 ### Methods detailed
 
