@@ -35,7 +35,7 @@ function UIBaseWidget(ID, options)
 
 | name | type | notes |
 | --- | --- | --- |
-| [`$el`](#$el) | `jQuery Object` | main container element as `jQuery object` |
+| [`$el`](#el) | `jQuery Object` | main container element as `jQuery object` |
 | [`_ID`](#_id) | `String` | ID attribute for `this.$el` |
 | [`_globalSelectors`](#_globalselectors) | `Object` |  |
 | [`_options`](#_options) | `Object` |  |
