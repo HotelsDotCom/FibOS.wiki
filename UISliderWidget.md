@@ -57,23 +57,23 @@ function UISliderWidget(ID, options)
 ## Options detailed
 
 #### _options.callback
-type `Function`
+type `Function`  
 default value `null`
 
 #### _options.initialValue
-type `Number`
+type `Number`  
 default value `100`
 
 #### _options.maxValue
-type `Number`
+type `Number`  
 default value `100`
 
 #### _options.minValue
-type `Number`
+type `Number`  
 default value `0`
 
 #### _options.stepValue
-type `Number`
+type `Number`  
 default value `1`
 
 ## Properties detailed
@@ -87,34 +87,38 @@ type `Boolean`
 ## Methods detailed
 
 #### getSliderPerc
-Retrieves the slider percentage value.
 ```javascript
 function getSliderPerc()
 ```
+Retrieves the slider percentage value.
+
 returns `{Number}`
 
 #### getSliderVal
-Retrieves the slider numeric value.
 ```javascript
 function getSliderVal()
 ```
+Retrieves the slider numeric value.
+
 returns `{Number}`
 
 #### setSliderPerc
-Sets the slider value from given `percentage`.
 ```javascript
 function setSliderPerc(percentage)
 ```
+Sets the slider value from given `percentage`.
+
 params
 - `percentage` `{Number}` : the percentage to be converted into value
 
 returns `void`
 
 #### setSliderVal
-Sets the slider value from given `value`.
 ```javascript
 function setSliderVal(value)
 ```
+Sets the slider value from given `value`.
+
 params
 - `value` `{Number}` : the value to be set
 
