@@ -19,7 +19,6 @@ Extends [`UIBaseWidget`](./UIBaseWidget).
 function UIRulerWidget(ID, options)
 ```
 ## Params
-
 `UIRulerWidget` does not have custom params. See [`UIBaseWidget`](./UIBaseWidget#params) for details.
 
 ## Options
@@ -36,11 +35,9 @@ function UIRulerWidget(ID, options)
 | [`showRulerV`](#_optionsshowrulerv) | `Boolean` | `true` | toggle display of vertical ruler |
 
 ## Properties
-
 `UIRulerWidget` does not have custom properties. See [`UIBaseWidget`](./UIBaseWidget#properties) for details.
 
 ## Methods
-
 `UIRulerWidget` does not have custom methods. See [`UIBaseWidget`](./UIBaseWidget#methods-public) for details.
 
 ---
@@ -105,11 +102,9 @@ default value `true`
 Whether to show the _vertical_ ruler.
 
 ## Properties
-
 `UIRulerWidget` does not have custom properties. See [`UIBaseWidget`](./UIBaseWidget#properties-detailed) for details.
 
 ## Methods
-
 `UIRulerWidget` does not have custom methods. See [`UIBaseWidget`](./UIBaseWidget#methods-detailed) for details.
 
 ---

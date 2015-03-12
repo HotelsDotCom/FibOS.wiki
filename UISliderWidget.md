@@ -1,9 +1,13 @@
-- [Constructor](#constructor)
-- [Params](#params)
-- [Options](#options)
-- [Properties](#properties)
-- [Methods](#methods)
-- [Example](#example)
+[Overview](#overview) |
+[Details](#details) |
+[Examples](#examples)
+
+# Overview
+[Constructor](#constructor) |
+[Params](#params) |
+[Options](#options) |
+[Properties](#properties) |
+[Methods](#methods)
 
 ## Constructor
 Extends [`UIBaseWidget`](./UIBaseWidget).
@@ -11,11 +15,7 @@ Extends [`UIBaseWidget`](./UIBaseWidget).
 function UISliderWidget(ID, options)
 ```
 ## Params
-
-| name | type | notes |
-|---|---|---|
-| `ID` | `String` | main container's ID attribute |
-| `options` | `Object` | custom option object |
+`UISliderWidget` does not have custom params. See [`UIBaseWidget`](./UIBaseWidget#params) for details.
 
 ## Options
 
@@ -35,6 +35,56 @@ function UISliderWidget(ID, options)
 | `sliding` | `Boolean` |  |
 
 ## Methods
+
+| name | returns | notes |
+| --- | --- | --- |
+| [`getSliderPerc()`](#getsliderperc) | `Number` | retrieves the slider percentage value |
+| [`getSliderVal()`](#getsliderval) | `Number` | retrieves the slider numeric value |
+| [`setSliderPerc(percentage)`](#setsliderperc) | `void` | sets the slider value from given `percentage` |
+| [`setSliderVal(value)`](#setsliderval) | `void` | sets the slider value from given `value` |
+
+---
+
+# Details
+[Params](#params-detailed) |
+[Options](#options-detailed) |
+[Properties](#properties-detailed) |
+[Methods](#methods-detailed)
+
+## Params detailed
+`UISliderWidget` does not have custom params. See [`UIBaseWidget`](./UIBaseWidget#params-detailed) for details.
+
+## Options detailed
+
+#### _options.callback
+type `Function`
+default value `null`
+
+#### _options.initialValue
+type `Number`
+default value `100`
+
+#### _options.maxValue
+type `Number`
+default value `100`
+
+#### _options.minValue
+type `Number`
+default value `0`
+
+#### _options.stepValue
+type `Number`
+default value `1`
+
+## Properties detailed
+
+#### mousezero
+type `Number`
+
+#### sliding
+type `Boolean`
+
+## Methods detailed
 
 #### getSliderPerc
 Retrieves the slider percentage value.
@@ -56,7 +106,7 @@ Sets the slider value from given `percentage`.
 function setSliderPerc(percentage)
 ```
 params
-- `percentage` `{Number}` :
+- `percentage` `{Number}` : the percentage to be converted into value
 
 returns `void`
 
@@ -66,11 +116,14 @@ Sets the slider value from given `value`.
 function setSliderVal(value)
 ```
 params
-- `value` `{Number}` :
+- `value` `{Number}` : the value to be set
 
 returns `void`
 
-## Example
+---
+
+# Examples
+Instantiate two sliders with different options
 ```javascript
 var slider_a = new UISliderWidget('slider_a', {
     callback: function(perc,value){console.log('slider A - perc:%d, value:%d',perc,value);},
