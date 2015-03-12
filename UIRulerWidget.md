@@ -116,7 +116,8 @@ Whether to show the **vertical** ruler.
 
 # Examples
 ```javascript
-var myRuler = new UIRulerWidget('#myElement', {
+var myRuler = new UIRulerWidget('myRuler', {
+    reference: '#myElement',
     showMousePos: false,
     rulerWidth: 30,
     extension: {
