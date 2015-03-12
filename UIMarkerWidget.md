@@ -36,16 +36,7 @@ function UIMarkerWidget(ID, options)
 | [`fontData`](#_optionsfontdata) | `String` | `'markerFI'` | data name for fontinfo elements |
 | [`markerClass`](#_optionsmarkerclass) | `String` | `'fiboMarker'` | common highlight element class |
 | [`markerData`](#_optionsmarkerdata) | `String` | `'markerHL'` | data name for marker elements |
-| [`taglist`](#_optionstaglist) | `Object` | [see below](#taglist-default-value) | list of tags on which to apply the marker |
-
-###### `taglist` default value:
-```javascript
-this._options.taglist = {
-    p:true, span:true, strong:true, li:true,
-    h1:true, h2:true, h3:true, h4:true, h5:true, h6:true,
-    a:true, input:true, select:true, textfield:true, label:true
-};
-```
+| [`taglist`](#_optionstaglist) | `Object` | [see below](#_optionstaglist) | list of tags on which to apply the marker |
 
 ## Properties
 `UIMarkerWidget` does not have custom properties. See [`UIBaseWidget`](./UIBaseWidget#properties) for details.
@@ -74,41 +65,56 @@ this._options.taglist = {
 
 #### _options.checkUseFont
 type `Function`
+default value `null`
 
 Custom function that should return a `Boolean` value defining if the `font-info` element will be visible or not (eg. the function can returns the `checked` state of a checkbox).
 
 #### _options.checkUseMarker
 type `Function`
+default value `null`
 
 Custom function that should return a `Boolean` value defining if the `text-highlight` element will be visible or not (eg. the function can returns the `checked` state of a checkbox).
 
 #### _options.excluded
 type `String`
+default value `''`
 
 A selector that should NOT match when a tag is clicked, so to avoid the marker feature to work on those elements.
 
 #### _options.fontClass
 type `String`
+default value `'fiboFontInfo'`
 
 The class name that will be used for the `font-info` element.
 
 #### _options.fontData
 type `String`
+default value `'markerFI'`
 
 The data name that will be used to store `font-info` information on the clicked tag.
 
 #### _options.markerClass
 type `String`
+default value `'fiboMarker'`
 
 The class name that will be used for the `text-highlight` element.
 
 #### _options.markerData
 type `String`
+default value `'markerHL'`
 
 The data name that will be used to store `text-highlight` information on the clicked tag.
 
 #### _options.taglist
 type `Object`
+default value
+```javascript
+this._options.taglist = {
+    p:true, span:true, strong:true, li:true,
+    h1:true, h2:true, h3:true, h4:true, h5:true, h6:true,
+    a:true, input:true, select:true, textfield:true, label:true
+};
+```
 
 It contains all supported tags as properties, each one with a `Boolean` value defining if it's actually supported.
 
