@@ -68,12 +68,12 @@ function UIBaseWidget(ID, options)
 
 ### Options detailed
 
-#### extension
+#### _options.extension
 type `Object`
 
 This `Object` contains all custom style overrides passed during instantiation process.
 
-#### reference
+#### _options.reference
 type `String`
 
 This `String` represent the selector of reference element, that is the one whose children will be affected by the widget.
