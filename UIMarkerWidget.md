@@ -64,7 +64,7 @@ this._options.taglist = {
 [Methods](#methods-detailed)
 
 ## Params detailed
-`UIMarkerWidget` does not have custom params. See [`UIBaseWidget`](./UIBaseWidget#params) for details.
+`UIMarkerWidget` does not have custom params. See [`UIBaseWidget`](./UIBaseWidget#params-detailed) for details.
 
 ## Options detailed
 
@@ -109,7 +109,7 @@ type `Object`
 It contains all supported tags as properties, each one with a `Boolean` value defining if it's actually supported.
 
 ## Properties detailed
-`UIMarkerWidget` does not have custom properties. See [`UIBaseWidget`](./UIBaseWidget#properties) for details.
+`UIMarkerWidget` does not have custom properties. See [`UIBaseWidget`](./UIBaseWidget#properties-detailed) for details.
 
 ## Methods detailed
 
