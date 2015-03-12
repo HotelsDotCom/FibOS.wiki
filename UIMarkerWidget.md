@@ -64,49 +64,49 @@ function UIMarkerWidget(ID, options)
 ## Options detailed
 
 #### _options.checkUseFont
-type `Function`
+type `Function`  
 default value `null`
 
 Custom function that should return a `Boolean` value defining if the `font-info` element will be visible or not (eg. the function can returns the `checked` state of a checkbox).
 
 #### _options.checkUseMarker
-type `Function`
+type `Function`  
 default value `null`
 
 Custom function that should return a `Boolean` value defining if the `text-highlight` element will be visible or not (eg. the function can returns the `checked` state of a checkbox).
 
 #### _options.excluded
-type `String`
+type `String`  
 default value `''`
 
 A selector that should NOT match when a tag is clicked, so to avoid the marker feature to work on those elements.
 
 #### _options.fontClass
-type `String`
+type `String`  
 default value `'fiboFontInfo'`
 
 The class name that will be used for the `font-info` element.
 
 #### _options.fontData
-type `String`
+type `String`  
 default value `'markerFI'`
 
 The data name that will be used to store `font-info` information on the clicked tag.
 
 #### _options.markerClass
-type `String`
+type `String`  
 default value `'fiboMarker'`
 
 The class name that will be used for the `text-highlight` element.
 
 #### _options.markerData
-type `String`
+type `String`  
 default value `'markerHL'`
 
 The data name that will be used to store `text-highlight` information on the clicked tag.
 
 #### _options.taglist
-type `Object`
+type `Object`  
 default value
 ```javascript
 this._options.taglist = {
