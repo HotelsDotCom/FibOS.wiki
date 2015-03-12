@@ -3,6 +3,11 @@
 - [Examples](#examples)
 
 # Overview
+Once this widget is initialized, it can catch all `click` events on specific tags (defined in [`taglist`](#_optionstaglist) option) and can display two kind of informations: `font-info` and `text-highlight`.
+- The `font-info` element will display a graphic element as shorthand for `font-family`, `font-weight` and `font-size` css rules satisfied by the given tag selector.
+- The `text-highlight` element will highlight the text boundaries concerning spacing issues: this results to a cyan blue semi-transparent rectangle above the clicked text whose height is just 2 pixels above and 2 pixels below the lowercase bounding box.
+
+Jump to:
 - [Constructor](#constructor)
 - [Params](#params)
 - [Options](#options)
@@ -65,8 +70,12 @@ this._options.taglist = {
 #### _options.checkUseFont
 type `Function`
 
+Custom function that should return a `Boolean` value defining if the `font-info` element should be visible or not.
+
 #### _options.checkUseMarker
 type `Function`
+
+Custom function that should return a `Boolean` value defining if the `text-highlight` element should be visible or not.
 
 #### _options.excluded
 type `String`
@@ -89,40 +98,44 @@ type `Object`
 ## Methods detailed
 
 #### addMarkerToElement
-Adds the `highlight` and `font-info` elements around the given DOM element, depending on what `_options.checkUseMarker` and `_options.checkUseFont` return.
 ```javascript
 function addMarkerToElement(element)
 ```
+Adds the `highlight` and `font-info` elements around the given DOM element, depending on what `_options.checkUseMarker` and `_options.checkUseFont` return.
+
 params
 - `element` `{DOMElement}` : the DOM element to be analyzed
 
 returns `{Boolean}`
 
 #### markEvent
-Bound to `click` event on every tag of `_options.taglist`. It will call `addMarkerToElement(event.target)`.
 ```javascript
 function markEvent(event)
 ```
+Bound to `click` event on every tag of `_options.taglist`. It will call `addMarkerToElement(event.target)`.
+
 params
 - `event` `{Event}` :
 
 returns `{Boolean}`
 
 #### toggleListener
-Depending on `toggle` parameter, it will activate/deactivate the `event.preventDefaults()` calls when a tag from `_options.taglist` is clicked.
 ```javascript
 function toggleListener(toggle)
 ```
+Depending on `toggle` parameter, it will activate/deactivate the `event.preventDefaults()` calls when a tag from `_options.taglist` is clicked.
+
 params
 - `toggle` `{Boolean}` :
 
 returns `void`
 
 #### unmarkEvent
-Bound to `click` event on both `highlight` and `font-info` elements. It will remove the clicked marker element.
 ```javascript
 function unmarkEvent(event)
 ```
+Bound to `click` event on both `highlight` and `font-info` elements. It will remove the clicked marker element.
+
 params
 - `event` `{Event}` :
 
@@ -132,13 +145,21 @@ returns `{Boolean}`
 
 # Examples
 
+Instantiate a `UIMarkerWidget` with custom options
 ```javascript
 var myMarker = new UIMarkerWidget('body', {
     checkUseMarker: function(){return false;},
     excluded: '.error,.info,#outsideScope',
     taglist: {select:false, dfn:true, dt:true, small:true, big:true}
 });
+```
 
-// show the marker infos on #insideScope element
+Enable the tool to retrieve font information on `click` event
+```javascript
+myMarker.toggleListener(true);
+```
+
+Show the marker elements on `#insideScope` element
+```javascript
 myMarker.addMarkerToElement(document.getElementByID('insideScope'));
 ```
