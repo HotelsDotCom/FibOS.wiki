@@ -26,14 +26,14 @@ function UIRulerWidget(ID, options)
 
 | name | type | default | notes |
 | --- | --- | --- | --- |
-| `guidelinesContainer` | `String` | `'#ruler_guides'` | where guidelines will be appended |
-| `rulerStepMed` | `Number` | `5` | number of medium notches before max notch |
-| `rulerStepMin` | `Number` | `2` | number of minimum units before medium notch |
-| `rulerUnit` | `Number` | `5` | minimum unit interval (in pixel) |
-| `rulerWidth` | `Number` | `20` | width of both rulers |
-| `showMousePos` | `Boolean` | `true` | toggle display of mouse coordinates |
-| `showRulerH` | `Boolean` | `true` | toggle display of horizontal ruler |
-| `showRulerV` | `Boolean` | `true` | toggle display of vertical ruler |
+| [`guidelinesContainer`](#_optionsguidelinescontainer) | `String` | `'#ruler_guides'` | where guidelines will be appended |
+| [`rulerStepMed`](#_optionsrulerstepmed) | `Number` | `5` | number of medium notches before max notch |
+| [`rulerStepMin`](#_optionsrulerstepmin) | `Number` | `2` | number of minimum units before medium notch |
+| [`rulerUnit`](#_optionsrulerunit) | `Number` | `5` | minimum unit interval (in pixel) |
+| [`rulerWidth`](#_optionsrulerwidth) | `Number` | `20` | width of both rulers |
+| [`showMousePos`](#_optionsshowmousepos) | `Boolean` | `true` | toggle display of mouse coordinates |
+| [`showRulerH`](#_optionsshowrulerh) | `Boolean` | `true` | toggle display of horizontal ruler |
+| [`showRulerV`](#_optionsshowrulerv) | `Boolean` | `true` | toggle display of vertical ruler |
 
 ## Properties
 
