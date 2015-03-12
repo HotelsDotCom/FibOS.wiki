@@ -16,15 +16,15 @@ function UIBaseWidget(ID, options)
 
 | name | type | notes |
 |---|---|---|
-| `ID` | `String` | main container's ID attribute |
-| `options` | `Object` | custom option object |
+| [`ID`](#paramid) | `String` | main container's ID attribute |
+| [`options`](#paramoptions) | `Object` | custom option object |
 
 ## Options
 
 | name | type | default | notes |
 | --- | --- | --- | --- |
-| [`extension`](#extension) | `Object` | `{}` | style object to customize widget layout |
-| [`reference`](#reference) | `String` | `'body'` | selector of main element whose children will be affected by the widget |
+| [`extension`](#_optionsextension) | `Object` | `{}` | style object to customize widget layout |
+| [`reference`](#_optionsreference) | `String` | `'body'` | selector of main element whose children will be affected by the widget |
 
 ## Properties
 
@@ -62,9 +62,15 @@ function UIBaseWidget(ID, options)
 
 ### Params detailed
 
-#### ID
+#### (param) ID
+type `String`
 
-#### 
+Attribute ID that will be assigned to the main container element `$el`.
+
+#### (param) options
+type `Object`
+
+This `Object` should contains all options overrides needed for a single instance. Its [`extension`](#_optionsextention) property will override the layout.
 
 ### Options detailed
 
@@ -89,7 +95,7 @@ If the widget needs to be rendered, the `createSubElements()` method should be e
 #### _ID
 type `String`
 
-Attribute ID that will be assigned to the main container element `$el`.
+Attribute ID that is assigned to the main container element `$el`.
 
 #### _globalSelectors
 type `Object`
