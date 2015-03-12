@@ -39,16 +39,29 @@ function UIBaseWidget(ID, options)
 
 ## Methods (_public_)
 
+| name | returns | notes |
+| --- | --- | --- |
+| [`hide()`](#hide) | `void` | shorthand for `$el.hide()` |
+| [`show()`](#show) | `void` | shorthand for `$el.show()` 
+| [`setOptions(...)`](#setoptions) | `void` | extends `this._options` using passed Objects |
+| [`setStyles(...)`](#setstyles) | `void` | extends `this._styles` using passed Objects |
+
+---
+
 #### hide
 ```javascript
 function hide()
 ```
+This method simply calls `this.$el.hide()`.
+
 returns `void`
 
 #### show
 ```javascript
 function show()
 ```
+This method simply calls `this.$el.show()`.
+
 returns `void`
 
 #### setOptions
@@ -56,8 +69,10 @@ returns `void`
 ```javascript
 function setOptions(...)
 ```
+Use this method to easily extend `this._options` passing a list of options `Object`.
+
 params
-- a mutable list of options `Object` that will extend `this._options`
+- a mutable list of options `Object`
 
 returns `void`
 
@@ -66,8 +81,10 @@ returns `void`
 ```javascript
 function setStyles(...)
 ```
+Use this method to easily extend `this._styles` passing a list of styles `Object`.
+
 params
-- a mutable list of styles `Object` that will extend `this._styles`
+- a mutable list of styles `Object`
 
 returns `void`
 
