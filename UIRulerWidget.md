@@ -57,49 +57,49 @@ function UIRulerWidget(ID, options)
 ## Options detailed
 
 #### _options.guidelinesContainer
-type `String`
+type `String`  
 default value `'#ruler_guides'`
 
 Selector for the guidelines container.
 
 #### _options.rulerStepMed
-type `Number`
+type `Number`  
 default value `5`
 
 Number of medium notches before max notch.
 
 #### _options.rulerStepMin
-type `Number`
+type `Number`  
 default value `2`
 
 Number of minimum units before medium notch.
 
 #### _options.rulerUnit
-type `Number`
+type `Number`  
 default value `5`
 
 Minimum unit interval (in pixel).
 
 #### _options.rulerWidth
-type `Number`
+type `Number`  
 default value `20`
 
 Width of both rulers (ie. width of the _vertical ruler_ and height of the _horizontal ruler_).
 
 #### _options.showMousePos
-type `Boolean`
+type `Boolean`  
 default value `true`
 
 Whether to show _mouse coordinates_ element.
 
 #### _options.showRulerH
-type `Boolean`
+type `Boolean`  
 default value `true`
 
 Whether to show the **horizontal** ruler.
 
 #### _options.showRulerV
-type `Boolean`
+type `Boolean`  
 default value `true`
 
 Whether to show the **vertical** ruler.
