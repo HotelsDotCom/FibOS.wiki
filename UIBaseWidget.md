@@ -116,7 +116,8 @@ will produce this css
 #### _options
 type `Object`
 
-The options `Object`.
+This `Object` will contain all _options_ needed by the widget that can be overridden during instantiation process.
+By default, all widgets will have `reference` and `extension` properties. Calling [`setOptions(...)`](#setoptions) will enhance `_options` and the best place to do it is inside [`initOptions(opt)`](#initoptions) extension.
 
 #### _selectorsMapping
 type `Object`
@@ -157,7 +158,8 @@ will produce this css
 #### _styles
 type `Object`
 
-The styles Object.
+This `Object` will contain all _styles_ needed by the widget that can be overridden during instantiation process.
+Calling [`setStyles(...)`](#setstyles) will enhance `_styles` and the best place to do it is inside [`initStyles(opt)`](#initstyles) extension.
 
 ### Methods detailed
 
