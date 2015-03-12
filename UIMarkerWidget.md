@@ -19,7 +19,6 @@ Extends [`UIBaseWidget`](./UIBaseWidget).
 function UIMarkerWidget(ID, options)
 ```
 ## Params
-
 `UIMarkerWidget` does not have custom params. See [`UIBaseWidget`](#./UIBaseWidget#params) for details.
 
 ## Options
@@ -45,7 +44,6 @@ this._options.taglist = {
 ```
 
 ## Properties
-
 `UIMarkerWidget` does not have custom properties. See [`UIBaseWidget`](#./UIBaseWidget#properties) for details.
 
 ## Methods
@@ -60,9 +58,13 @@ this._options.taglist = {
 ---
 
 # Details
-[Options](#options-detailed) | 
-[Properties](#properties-detailed) | 
+[Params](#params-detailed) |
+[Options](#options-detailed) |
+[Properties](#properties-detailed) |
 [Methods](#methods-detailed)
+
+## Params detailed
+`UIMarkerWidget` does not have custom params. See [`UIBaseWidget`](#./UIBaseWidget#params) for details.
 
 ## Options detailed
 
@@ -79,20 +81,35 @@ Custom function that should return a `Boolean` value defining if the `text-highl
 #### _options.excluded
 type `String`
 
+A selector that should NOT match when a tag is clicked, so to avoid the marker feature to work on those elements.
+
 #### _options.fontClass
 type `String`
+
+The class name that will be used for the `font-info` element.
 
 #### _options.fontData
 type `String`
 
+The data name that will be used to store `font-info` information on the clicked tag.
+
 #### _options.markerClass
 type `String`
+
+The class name that will be used for the `text-highlight` element.
 
 #### _options.markerData
 type `String`
 
+The data name that will be used to store `text-highlight` information on the clicked tag.
+
 #### _options.taglist
 type `Object`
+
+It contains all supported tags as properties, each one with a `Boolean` value defining if it's actually supported.
+
+## Properties detailed
+`UIMarkerWidget` does not have custom properties. See [`UIBaseWidget`](#./UIBaseWidget#properties) for details.
 
 ## Methods detailed
 
