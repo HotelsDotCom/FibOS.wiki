@@ -203,6 +203,7 @@ function afterInit()
 returns `void`
 
 #### appendTo
+`v1.1.4+`
 ```javascript
 function appendTo(parent)
 ```
