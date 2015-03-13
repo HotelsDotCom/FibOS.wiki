@@ -37,8 +37,8 @@ function UISpacerWidget(ID, options)
 | name | type | notes |
 | --- | --- | --- |
 | [`defaultGroupName`](#defaultgroupname) | `String` |  |
-| [`dragged`](#dragged) | `jQuery Object` |  |
-| [`dragging`](#dragging) | `jQuery Object` |  |
+| [`dragged`](#dragged) | `jQuery` |  |
+| [`dragging`](#dragging) | `jQuery` |  |
 | [`lastUsedGroup`](#lastusedgroup) | `String` |  |
 | [`mousezero`](#mousezero) | `Object` |  |
 | [`spacersGroups`](#spacersgroups) | `Object` |  |
@@ -127,10 +127,10 @@ Each index has an Object with `s`,`f`,`l` properties, respectively for the symbo
 type `String`
 
 #### dragged
-type `jQuery Object`
+type `jQuery`
 
 #### dragging
-type `jQuery Object`
+type `jQuery`
 
 #### lastUsedGroup
 type `String`
@@ -158,7 +158,7 @@ returns `void`
 function dragSpacer($spacer)
 ```
 params
-- `$spacer` `{jQuery Object}` : 
+- `$spacer` `{jQuery}` : 
 
 returns `void`
 
