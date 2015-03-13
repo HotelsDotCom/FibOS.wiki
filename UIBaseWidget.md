@@ -35,7 +35,7 @@ function UIBaseWidget(ID, options)
 
 | name | type | notes |
 | --- | --- | --- |
-| [`$el`](#el) | `jQuery Object` | main container element as `jQuery object` |
+| [`$el`](#el) | `jQuery` | main container element as `jQuery object` |
 | [`_ID`](#_id) | `String` | ID attribute for `this.$el` |
 | [`_globalSelectors`](#_globalselectors) | `Object` |  |
 | [`_options`](#_options) | `Object` |  |
@@ -46,6 +46,7 @@ function UIBaseWidget(ID, options)
 
 | name | returns | notes |
 | --- | --- | --- |
+| [`appendTo(parent)`](#appendto) | `void` | shorthand for `$el.appendTo(parent)` |
 | [`hide()`](#hide) | `void` | shorthand for `$el.hide()` |
 | [`setOptions(...)`](#setoptions) | `void` | extends `this._options` using passed Objects |
 | [`setStyles(...)`](#setstyles) | `void` | extends `this._styles` using passed Objects |
@@ -99,7 +100,7 @@ This `String` represent the selector of reference element, that is the one whose
 ## Properties detailed
 
 #### $el
-type `jQuery Object`
+type `jQuery`
 
 Main container element that will be created by `_createElement()` internal method.  
 If the widget needs to be rendered, the [`createSubElements()`](#createsubelements) method should be extended.
@@ -199,6 +200,17 @@ Calling [`setStyles(...)`](#setstyles) will enhance it and the best place to do 
 ```javascript
 function afterInit()
 ```
+returns `void`
+
+#### appendTo
+```javascript
+function appendTo(parent)
+```
+This method simply calls `this.$el.appendTo(parent)`.
+
+params
+- `parent` `{jQuery | String}` : could be the parent jQuery object or the parent selector
+
 returns `void`
 
 #### createSubElements
