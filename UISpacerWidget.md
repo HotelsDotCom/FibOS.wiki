@@ -283,6 +283,7 @@ params
 returns `void`
 
 #### spacersGroupLength
+`v1.0.2+`  
 ```javascript
 function spacersGroupLength(groupName)
 ```
