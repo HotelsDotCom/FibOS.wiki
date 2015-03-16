@@ -62,6 +62,7 @@ function UISpacerWidget(ID, options)
 | [`selectGroup(groupName)`](#selectgroup) | `void` |  |
 | [`setLocalStorage()`](#setlocalstorage) | `Boolean` |  |
 | [`setMouseZero(mousezero)`](#setmousezero) | `void` |  |
+| [`spacersGroupLength(groupName)`](#spacersgrouplength) | `void` |  |
 | [`updateGroups()`](#updategroups) | `void` |  |
 
 ---
@@ -280,6 +281,15 @@ params
 - `mousezero` `{Object}` : 
 
 returns `void`
+
+#### spacersGroupLength
+```javascript
+function spacersGroupLength(groupName)
+```
+params
+- `groupName` `{String}` : the group name to count spacers into; if none passed, it counts spacers on `lastUsedGroup`
+
+returns `{Number}`
 
 #### updateGroups
 ```javascript
