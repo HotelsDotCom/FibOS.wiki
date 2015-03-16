@@ -35,8 +35,8 @@ function UISliderWidget(ID, options)
 
 | name | type | notes |
 | --- | --- | --- |
-| [`mousezero`](#mousezero) | `Number` |  |
-| [`sliding`](#sliding) | `Boolean` |  |
+| [`_mousezero`](#_mousezero) | `Number` |  |
+| [`_sliding`](#_sliding) | `Boolean` |  |
 
 ## Methods
 
@@ -61,31 +61,31 @@ function UISliderWidget(ID, options)
 ## Options detailed
 
 #### _options.callback
-type `Function`  
+type `Function`
 default value `null`
 
 #### _options.initialValue
-type `Number`  
+type `Number`
 default value `100`
 
 #### _options.maxValue
-type `Number`  
+type `Number`
 default value `100`
 
 #### _options.minValue
-type `Number`  
+type `Number`
 default value `0`
 
 #### _options.stepValue
-type `Number`  
+type `Number`
 default value `1`
 
 ## Properties detailed
 
-#### mousezero
+#### _mousezero
 type `Number`
 
-#### sliding
+#### _sliding
 type `Boolean`
 
 ## Methods detailed

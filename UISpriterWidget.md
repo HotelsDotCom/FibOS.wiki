@@ -35,9 +35,9 @@ function UISpriterWidget(ID, options)
 
 | name | type | notes |
 |---|---|---|
-| [`spritesInfo`](#spritesinfo) | `Object` |  |
-| [`spritesLoaded`](#spritesloaded) | `Number` |  |
-| [`spritesTotal`](#spritestotal) | `Number` |  |
+| [`_spritesInfo`](#_spritesinfo) | `Object` |  |
+| [`_spritesLoaded`](#_spritesloaded) | `Number` |  |
+| [`_spritesTotal`](#_spritestotal) | `Number` |  |
 
 ## Methods
 
@@ -57,56 +57,56 @@ function UISpriterWidget(ID, options)
 ## Options detailed
 
 #### _options.border
-type `String`  
+type `String`
 default value `'#0f0'`
 
 The css `border-color` value used when displaying sprites.
 
 #### _options.callback
-type `Function`  
+type `Function`
 default value `null`
 
 Method called when all sprites are loaded.
 
 #### _options.color
-type `String`  
+type `String`
 default value `'#f00'`
 
 The css `background-color` value used for sprites obscurer rectangles.
 
 #### _options.domain
-type `String`  
+type `String`
 default value `''`
 
 Accepted base domain: images will not be loaded if the url doesn't contains this value.
 
 #### _options.image
-type `String`  
+type `String`
 default value `''`
 
 The image used as sprite background pattern.
 
 #### _options.opacity
-type `Number`  
+type `Number`
 default value `0.3`
 
 The css `opacity` value used for sprites obscurer rectangles.
 
 #### _options.visible
-type `Boolean`  
+type `Boolean`
 default value `true`
 
 Default visibility before and right after sprites are loaded.
 
 ## Properties detailed
 
-#### spritesInfo
+#### _spritesInfo
 type `Object`
 
-#### spritesLoaded
+#### _spritesLoaded
 type `Number`
 
-#### spritesTotal
+#### _spritesTotal
 type `Number`
 
 ## Methods detailed
