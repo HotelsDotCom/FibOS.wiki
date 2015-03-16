@@ -36,11 +36,12 @@ function UISpacerWidget(ID, options)
 
 | name | type | notes |
 | --- | --- | --- |
-| [`defaultGroupName`](#defaultgroupname) | `String` |  |
-| [`dragged`](#dragged) | `jQuery` |  |
-| [`dragging`](#dragging) | `jQuery` |  |
-| [`lastUsedGroup`](#lastusedgroup) | `String` |  |
-| [`mousezero`](#mousezero) | `Object` |  |
+| [`_defaultGroupName`](#_defaultgroupname) | `String` |  |
+| [`_dragged`](#_dragged) | `jQuery` |  |
+| [`_dragging`](#_dragging) | `jQuery` |  |
+| [`_lastUsedGroup`](#_lastusedgroup) | `String` |  |
+| [`_mousezero`](#_mousezero) | `Object` |  |
+| [`spacerObjects`](#spacerobjects) | `Object` |  |
 | [`spacersGroups`](#spacersgroups) | `Object` |  |
 
 ## Methods
@@ -124,19 +125,22 @@ Each index has an Object with `s`,`f`,`l` properties, respectively for the symbo
 
 ## Properties detailed
 
-#### defaultGroupName
+#### _defaultGroupName
 type `String`
 
-#### dragged
+#### _dragged
 type `jQuery`
 
-#### dragging
+#### _dragging
 type `jQuery`
 
-#### lastUsedGroup
+#### _lastUsedGroup
 type `String`
 
-#### mousezero
+#### _mousezero
+type `Object`
+
+#### spacerObjects
 type `Object`
 
 #### spacersGroups
