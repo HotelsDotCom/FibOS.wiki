@@ -203,7 +203,7 @@ function afterInit()
 returns `void`
 
 #### appendTo
-`v1.1.4+`
+`v1.0.2+`
 ```javascript
 function appendTo(parent)
 ```
@@ -253,7 +253,7 @@ params
 returns `void`
 
 #### setOptions
-`v1.1.4+`
+`v1.0.2+`
 ```javascript
 function setOptions(...)
 ```
@@ -265,7 +265,7 @@ params
 returns `void`
 
 #### setStyles
-`v1.1.4+`
+`v1.0.2+`
 ```javascript
 function setStyles(...)
 ```
