@@ -46,10 +46,10 @@ function UIBaseWidget(ID, options)
 
 | name | returns | notes |
 | --- | --- | --- |
-| [`appendTo(parent)`](#appendto) | `void` | shorthand for `$el.appendTo(parent)` |
+| [`appendTo(parent)`](#appendto) | `void` | `v1.0.2+` shorthand for `$el.appendTo(parent)` |
 | [`hide()`](#hide) | `void` | shorthand for `$el.hide()` |
-| [`setOptions(...)`](#setoptions) | `void` | extends `this._options` using passed Objects |
-| [`setStyles(...)`](#setstyles) | `void` | extends `this._styles` using passed Objects |
+| [`setOptions(...)`](#setoptions) | `void` | `v1.0.2+` extends `this._options` using passed Objects |
+| [`setStyles(...)`](#setstyles) | `void` | `v1.0.2+` extends `this._styles` using passed Objects |
 | [`show()`](#show) | `void` | shorthand for `$el.show()` |
 
 ## Methods (_overridable_)
