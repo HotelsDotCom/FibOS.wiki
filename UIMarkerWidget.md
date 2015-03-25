@@ -104,7 +104,7 @@ default value `'markerFI'`
 The data name that will be used to store `font-info` information on the clicked tag.
 
 #### _options.linesClass
-`v1.0.4+`
+`v1.0.4+`  
 type `String`  
 default value `fiboLine`
 
