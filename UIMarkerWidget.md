@@ -163,6 +163,7 @@ params
 returns `{Boolean}`
 
 #### toggleListener
+Obsolete in `v1.0.4+`
 ```javascript
 function toggleListener(toggle)
 ```
