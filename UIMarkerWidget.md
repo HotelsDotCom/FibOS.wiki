@@ -29,13 +29,16 @@ function UIMarkerWidget(ID, options)
 
 | name | type | default | notes |
 | --- | --- | --- | --- |
-| [`checkUseFont`](#_optionscheckusefont) | `Function` | `null` | if this function returns false the fontinfo won't be applied |
-| [`checkUseMarker`](#_optionscheckusemarker) | `Function` | `null` | if this function returns false the marker won't be applied |
+| [`checkShowLines`](#_optionscheckshowlines) | `Boolean|Function` | `null` | if this function returns false the marker won't shows x-height lines |
+| [`checkUseFont`](#_optionscheckusefont) | `Boolean|Function` | `null` | if this function returns false the fontinfo won't be applied |
+| [`checkUseMarker`](#_optionscheckusemarker) | `Boolean|Function` | `null` | if this function returns false the marker won't be applied |
 | [`excluded`](#_optionsexcluded) | `String` | `''` | selector excluded from marker functionality |
 | [`fontClass`](#_optionsfontclass) | `String` | `'fiboFontInfo'` | common fontinfo element class |
 | [`fontData`](#_optionsfontdata) | `String` | `'markerFI'` | data name for fontinfo elements |
+| [`linesClass`](#_optionslinesclass) | `String` | `'fiboLine'` | common x-height line element class |
 | [`markerClass`](#_optionsmarkerclass) | `String` | `'fiboMarker'` | common highlight element class |
 | [`markerData`](#_optionsmarkerdata) | `String` | `'markerHL'` | data name for marker elements |
+| [`markerOffset`](#_optionsmarkeroffset) | `Number` | `2` | height offset of highlight elements |
 | [`taglist`](#_optionstaglist) | `Object` | [see below](#_optionstaglist) | list of tags on which to apply the marker |
 
 ## Properties
@@ -63,17 +66,24 @@ function UIMarkerWidget(ID, options)
 
 ## Options detailed
 
-#### _options.checkUseFont
-type `Function`  
-default value `null`
+#### _options.checkShowLines
+`v1.0.4+`
+type `Boolean|Function`  
+default value `true`
 
-Custom function that should return a `Boolean` value defining if the `font-info` element will be visible or not (eg. the function can returns the `checked` state of a checkbox).
+Simple Boolean value or a custom function that should return a `Boolean` value defining if the `text-highlight` element will shows also the x-height's top and base lines (eg. the function can returns the `checked` state of a checkbox).
+
+#### _options.checkUseFont
+type `Boolean|Function`  
+default value `true`
+
+Simple Boolean value or a custom function that should return a `Boolean` value defining if the `font-info` element will be visible or not (eg. the function can returns the `checked` state of a checkbox).
 
 #### _options.checkUseMarker
-type `Function`  
-default value `null`
+type `Boolean|Function`  
+default value `true`
 
-Custom function that should return a `Boolean` value defining if the `text-highlight` element will be visible or not (eg. the function can returns the `checked` state of a checkbox).
+Simple Boolean value or a custom function that should return a `Boolean` value defining if the `text-highlight` element will be visible or not (eg. the function can returns the `checked` state of a checkbox).
 
 #### _options.excluded
 type `String`  
@@ -92,6 +102,13 @@ type `String`
 default value `'markerFI'`
 
 The data name that will be used to store `font-info` information on the clicked tag.
+
+#### _options.linesClass
+`v1.0.4+`
+type `String`  
+default value `fiboLine`
+
+The class name that will be used for the `x-height` line elements.
 
 #### _options.markerClass
 type `String`  
