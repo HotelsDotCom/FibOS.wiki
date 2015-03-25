@@ -67,7 +67,7 @@ function UIMarkerWidget(ID, options)
 ## Options detailed
 
 #### _options.checkShowLines
-`v1.0.4+`
+`v1.0.4+`  
 type `Boolean|Function`  
 default value `true`
 
