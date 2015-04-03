@@ -170,7 +170,7 @@ params
 - `mzero` `{Object}` : 
 - `pos` `{Object}` : 
 
-returns `jQuery`
+returns `{Boolean}`
 
 #### dragSpacer
 ```javascript
@@ -237,7 +237,7 @@ params
 - `spacer` `{DOMElement}` : 
 - `pos` `{Object}` : 
 
-returns `{void}`
+returns `void`
 
 #### loadSpacersFromJson
 ```javascript
