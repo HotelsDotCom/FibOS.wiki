@@ -48,7 +48,8 @@ function UISpacerWidget(ID, options)
 
 | name | returns | notes |
 | --- | --- | --- |
-| [`addNewSpacer(number,groupName)`](#addnewspacer) | `void` |  |
+| [`addNewSpacer(number,groupName)`](#addnewspacer) | `jQuery` |  |
+| [`dragAddNewSpacer(spacer,mzero,pos)`](#dragaddnewspacer) | `Boolean` |  |
 | [`dragSpacer($spacer)`](#dragspacer) | `void` |  |
 | [`getFibonacci(min,max)`](#getfibonacci) | `String` |  |
 | [`getLocalStorage(hidden)`](#getlocalstorage) | `String` |  |
@@ -56,6 +57,7 @@ function UISpacerWidget(ID, options)
 | [`getSpacerType(spacer)`](#getspacertype) | `String` |  |
 | [`jsonToString(json,joinString)`](#jsontostring) | `String` |  |
 | [`loadSpacersFromJson(json,hidden)`](#loadspacersfromjson) | `String` |  |
+| [`moveSpacerTo(spacer,pos)`](#movespacerto) | `void` |  |
 | [`offsetCustomGroup(spacersList,offset)`](#offsetcustomgroup) | `void` |  |
 | [`offsetGroup(offset)`](#offsetgroup) | `void` |  |
 | [`renameGroup(oldName,newName)`](#renamegroup) | `Boolean` |  |
@@ -156,7 +158,19 @@ params
 - `number` `{Number}` : 
 - `groupName` `{String}` : 
 
-returns `void`
+returns `jQuery`
+
+#### dragAddNewSpacer
+`v1.0.6+`
+```javascript
+function dragAddNewSpacer(spacer, mzero, pos)
+```
+params
+- `spacer` `{DOMElement}` : 
+- `mzero` `{Object}` : 
+- `pos` `{Object}` : 
+
+returns `jQuery`
 
 #### dragSpacer
 ```javascript
@@ -213,6 +227,17 @@ params
 - `joinString` `{String}` : 
 
 returns `{String}`
+
+#### moveSpacerTo
+`v1.0.6+`
+```javascript
+function moveSpacerTo(spacer, pos)
+```
+params
+- `spacer` `{DOMElement}` : 
+- `pos` `{Object}` : 
+
+returns `{void}`
 
 #### loadSpacersFromJson
 ```javascript
