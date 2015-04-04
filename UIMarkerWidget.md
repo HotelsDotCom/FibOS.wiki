@@ -49,6 +49,7 @@ function UIMarkerWidget(ID, options)
 | name | returns | notes |
 | --- | --- | --- |
 | [`addMarkerToElement(element)`](#addmarkertoelement) | `Boolean` |  |
+| [`analyzeFonts()`](#analyzefonts) | `Object` |  |
 | [`markEvent(event)`](#markevent) | `Boolean` |  |
 | [`toggleListener(toggle)`](#togglelistener) | `void` |  |
 | [`unmarkEvent(event)`](#unmarkevent) | `Boolean` |  |
@@ -150,6 +151,15 @@ params
 - `element` `{DOMElement}` : the DOM element to be analyzed
 
 returns `{Boolean}`
+
+#### analyzeFonts
+`v1.0.6+`
+```javascript
+function analyzeFonts()
+```
+Analyze all elements in the page and returns an `Object` with `font-family` as properties and an `Array` of elements as each value.
+
+returns `{Object}`
 
 #### markEvent
 ```javascript
